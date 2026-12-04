@@ -236,6 +236,20 @@ Value=InterVehicle Communication
 Name=TeamLead
 Value=Jenova DeBrosse
 
+[DeviceSheet1]
+DocumentPath=..\..\..\Device_Sheets\RP2040_with_CAN.SchDot
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+GenerateClassCluster=0
+
+[DeviceSheet2]
+DocumentPath=..\..\..\Device_Sheets\RP2040.SchDot
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+GenerateClassCluster=0
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
@@ -1207,10 +1221,16 @@ NetClassManualEnabled=1
 NetClassSeparateForBusSections=0
 
 [LibraryUpdateOptions]
-SelectedOnly=0
+SelectedOnly=1
 UpdateVariants=1
 UpdateToLatestRevision=1
 PartTypes=0
+ComponentLibIdentifierKind0=Library Name And Type
+ComponentLibraryIdentifier0=Resistors.SchLib
+ComponentDesignItemID0=RESISTOR_1K_0.5%_0603
+ComponentSymbolReference0=RESISTOR_1K_0.5%_0603
+ComponentUpdate0=1
+ComponentIsDeviceSheet0=0
 FullReplace=1
 UpdateDesignatorLock=1
 UpdatePartIDLock=1
@@ -1224,6 +1244,37 @@ RemoveParameters=0
 AddModels=1
 RemoveModels=1
 UpdateCurrentModels=1
+ParameterName0=Comment
+ParameterUpdate0=1
+ParameterName1=Component Kind
+ParameterUpdate1=1
+ParameterName2=Description
+ParameterUpdate2=1
+ParameterName3=Digikey Part Numer
+ParameterUpdate3=1
+ParameterName4=Library Reference
+ParameterUpdate4=1
+ParameterName5=Made By
+ParameterUpdate5=1
+ParameterName6=Supplier
+ParameterUpdate6=1
+ParameterName7=Supplier 1
+ParameterUpdate7=1
+ParameterName8=Supplier Part Number 1
+ParameterUpdate8=1
+ParameterName9=Tolerance
+ParameterUpdate9=1
+ParameterName10=Value  (Ohms)
+ParameterUpdate10=1
+ParameterName11=Verified By
+ParameterUpdate11=1
+ParameterName12=Wattage
+ParameterUpdate12=1
+ModelTypeGroup0=PCBLIB
+ModelTypeUpdate0=1
+ModelType0=PCBLIB
+ModelName0=RESISTOR_0603
+ModelUpdate0=1
 
 [DatabaseUpdateOptions]
 SelectedOnly=0
