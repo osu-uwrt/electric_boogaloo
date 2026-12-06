@@ -153,41 +153,7 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document7]
-DocumentPath=Charge_PREAMP_sch.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=RTFFFFSL
-
-[Document8]
 DocumentPath=..\..\..\..\..\Public\Documents\Altium\PCBboard1.0.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=SMRVZBWI
-
-[Document9]
-DocumentPath=ChargePreAmp.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -201,7 +167,37 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
+DocumentUniqueId=SMRVZBWI
+
+<<<<<<< Updated upstream
+[Document9]
+DocumentPath=ChargePreAmp.SchDoc
+=======
+[Document8]
+DocumentPath=Charge_PREAMP.Annotation
+>>>>>>> Stashed changes
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+<<<<<<< Updated upstream
+AnnotateOrder=0
+=======
+AnnotateOrder=-1
+>>>>>>> Stashed changes
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+<<<<<<< Updated upstream
 DocumentUniqueId=RTFFFFSL
+=======
+DocumentUniqueId=
+>>>>>>> Stashed changes
 
 [Parameter1]
 Name=BoardRevision
