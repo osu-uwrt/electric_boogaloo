@@ -1,0 +1,81 @@
+Removed Pin From Net: NetName=NetC13_1 Pin=J5-1
+Removed Pin From Net: NetName=Filters 2.5V REF Pin=J5-2
+Removed Pin From Net: NetName=NetC19_1 Pin=J6-1
+Removed Pin From Net: NetName=Filters 2.5V REF Pin=J6-2
+Removed Pin From Net: NetName=NetC25_1 Pin=J7-1
+Removed Pin From Net: NetName=Filters 2.5V REF Pin=J7-2
+Removed Pin From Net: NetName=NetC31_1 Pin=J8-1
+Removed Pin From Net: NetName=Filters 2.5V REF Pin=J8-2
+Change Footprint: Footprint Not Found BOUR-SRN3015-2_V
+Change Footprint: Footprint Not Found FP-IHLP-6767GZ-FP_3_825x1-MFG
+Change Footprint: Footprint Not Found FP-RQ73C2A-IPC_B
+Change Footprint: Footprint Not Found FP-RQ73C2A-IPC_B
+Change Component Footprint: Designator=J5 Old Footprint=FP-S2B-XH-A-GU-MFG New Footprint=JST_B2B-XH-A
+Change Component Footprint: Designator=J6 Old Footprint=FP-S2B-XH-A-GU-MFG New Footprint=JST_B2B-XH-A
+Change Component Footprint: Designator=J7 Old Footprint=FP-S2B-XH-A-GU-MFG New Footprint=JST_B2B-XH-A
+Change Component Footprint: Designator=J8 Old Footprint=FP-S2B-XH-A-GU-MFG New Footprint=JST_B2B-XH-A
+Change Footprint: Footprint Not Found MCA 1206_VIS
+Change Component Comment : Designator=J5 Old Comment=S2B-XH-A-GU New Comment=B2B-XH-A
+Change Component Comment : Designator=J6 Old Comment=S2B-XH-A-GU New Comment=B2B-XH-A
+Change Component Comment : Designator=J7 Old Comment=S2B-XH-A-GU New Comment=B2B-XH-A
+Change Component Comment : Designator=J8 Old Comment=S2B-XH-A-GU New Comment=B2B-XH-A
+Change Managed Component Library Link : Designator=J5 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B8EE8E38-57E6-4EF3-8553-CCFC8FAD8347 Old ItemGUID=F1552B08-2081-4809-A0EF-86FD4C66D622 New ItemGUID=99DA7B77-83B2-4EA8-8E3B-42130FFCD7B2 Old RevisionGUID=FCDEA4AE-8223-4F26-892B-52388698C1BB New RevisionGUID=8DA1E321-8380-47A0-A77C-370AA8AFB6B2
+Change Managed Component Library Link : Designator=J6 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B8EE8E38-57E6-4EF3-8553-CCFC8FAD8347 Old ItemGUID=F1552B08-2081-4809-A0EF-86FD4C66D622 New ItemGUID=99DA7B77-83B2-4EA8-8E3B-42130FFCD7B2 Old RevisionGUID=FCDEA4AE-8223-4F26-892B-52388698C1BB New RevisionGUID=8DA1E321-8380-47A0-A77C-370AA8AFB6B2
+Change Managed Component Library Link : Designator=J7 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B8EE8E38-57E6-4EF3-8553-CCFC8FAD8347 Old ItemGUID=F1552B08-2081-4809-A0EF-86FD4C66D622 New ItemGUID=99DA7B77-83B2-4EA8-8E3B-42130FFCD7B2 Old RevisionGUID=FCDEA4AE-8223-4F26-892B-52388698C1BB New RevisionGUID=8DA1E321-8380-47A0-A77C-370AA8AFB6B2
+Change Managed Component Library Link : Designator=J8 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B8EE8E38-57E6-4EF3-8553-CCFC8FAD8347 Old ItemGUID=F1552B08-2081-4809-A0EF-86FD4C66D622 New ItemGUID=99DA7B77-83B2-4EA8-8E3B-42130FFCD7B2 Old RevisionGUID=FCDEA4AE-8223-4F26-892B-52388698C1BB New RevisionGUID=8DA1E321-8380-47A0-A77C-370AA8AFB6B2
+Change component parameters: Designator = "J5" ("J5"); Footprint = "FP-S2B-XH-A-GU-MFG"; UniqueID = "\GWIFWMLX" ("\GWIFWMLX")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Design Item ID"; Value = "B2B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "{'manufacturer': u'JST Sales America Inc.'}"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B2B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pin Count"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Source"; Value = "B2B-XH-A.SchLib"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J6" ("J6"); Footprint = "FP-S2B-XH-A-GU-MFG"; UniqueID = "\QYBMKUGZ" ("\QYBMKUGZ")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Design Item ID"; Value = "B2B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "{'manufacturer': u'JST Sales America Inc.'}"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B2B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pin Count"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Source"; Value = "B2B-XH-A.SchLib"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J7" ("J7"); Footprint = "FP-S2B-XH-A-GU-MFG"; UniqueID = "\XOGWEPKB" ("\XOGWEPKB")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Design Item ID"; Value = "B2B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "{'manufacturer': u'JST Sales America Inc.'}"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B2B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pin Count"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Source"; Value = "B2B-XH-A.SchLib"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J8" ("J8"); Footprint = "FP-S2B-XH-A-GU-MFG"; UniqueID = "\SPISICEU" ("\SPISICEU")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Design Item ID"; Value = "B2B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "{'manufacturer': u'JST Sales America Inc.'}"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B2B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pin Count"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Source"; Value = "B2B-XH-A.SchLib"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found MFLSMF20033X2
+Add Pin To Net: Unknown Pin: Pin F1-1
+Add Pin To Net: Unknown Pin: Pin F1-2
+Added Pin To Net: NetName=Filters 2.5V REF Pin=J5-1
+Added Pin To Net: NetName=NetC13_1 Pin=J5-2
+Added Pin To Net: NetName=Filters 2.5V REF Pin=J6-1
+Added Pin To Net: NetName=NetC19_1 Pin=J6-2
+Added Pin To Net: NetName=Filters 2.5V REF Pin=J7-1
+Added Pin To Net: NetName=NetC25_1 Pin=J7-2
+Added Pin To Net: NetName=Filters 2.5V REF Pin=J8-1
+Added Pin To Net: NetName=NetC31_1 Pin=J8-2
+Add Class Member: Failed to add class member : Component F1 2A / 30V
