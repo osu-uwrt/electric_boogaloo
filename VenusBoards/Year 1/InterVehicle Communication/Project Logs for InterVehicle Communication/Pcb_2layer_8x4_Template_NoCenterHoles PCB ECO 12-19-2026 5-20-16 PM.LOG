@@ -1,0 +1,30 @@
+Added Component: Designator=U1(THN_15-2425N)
+Added Component: Designator=U3(AM1DS-0505DH30LPZ)
+Added Component: Designator=Y1R(4-SMD, NO LEAD CRYSTAL 3.2x2.5mm)
+Add component (AddParameter): Name = "ESR"; Value = "100 Ohms"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Frequency"; Value = "12 MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Load Capacitance"; Value = "18pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Made By"; Value = "Robert Pafford"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "2151-RH100-12.000-18-2030-EXT-TRCT-ND"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin R9-
+Add Pin To Net: Unknown Pin: Pin R11-
+Added Pin To Net: NetName=NetC2_1 Pin=U1-1
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=+24 Pin=U1-3
+Added Pin To Net: NetName=GND Pin=U1-4
+Added Pin To Net: NetName=-24 Pin=U1-5
+Added Pin To Net: NetName=NetSB1_1 Pin=U1-6
+Added Pin To Net: NetName=NetC9_1 Pin=U3-1
+Added Pin To Net: NetName=GND Pin=U3-2
+Added Pin To Net: NetName=-5 Pin=U3-4
+Added Pin To Net: NetName=GND Pin=U3-5
+Added Pin To Net: NetName=+5 Pin=U3-6
+Added Pin To Net: NetName=NetR8_1 Pin=U13-2
+Added Pin To Net: NetName=XIN_RP2040 Pin=Y1R-1
+Added Pin To Net: NetName=GND Pin=Y1R-2
+Added Pin To Net: NetName=NetC2R_1 Pin=Y1R-3
+Added Pin To Net: NetName=GND Pin=Y1R-4
+Added Member To Class: ClassName=Power and Connections Member=Component U1 THN 15-2425N
+Added Member To Class: ClassName=Power and Connections Member=Component U3 AM1DS-0505DH30LPZ
+Added Member To Class: ClassName=U_RP2040_C Member=Component Y1R CRYSTAL 12.0000MHZ 18PF SMD
