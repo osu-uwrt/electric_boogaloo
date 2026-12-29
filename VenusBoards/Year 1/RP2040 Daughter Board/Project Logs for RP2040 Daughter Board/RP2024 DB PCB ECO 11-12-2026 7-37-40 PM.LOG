@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=CANH Pin=P2_2-8
+Added Pin To Net: NetName=CANL Pin=P2_2-8
+Added Pin To Net: NetName=GND Pin=P2_2-10
+Added Member To Class: ClassName=U_RP2040_C Member=Component C11R 1uF Ceramic 16V
+Added Member To Class: ClassName=U_RP2040_C Member=Component U1R RP2040
+Added Rule: Name=Schematic Supply Nets
