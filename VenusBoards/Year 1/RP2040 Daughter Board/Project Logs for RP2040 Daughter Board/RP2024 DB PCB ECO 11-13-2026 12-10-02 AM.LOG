@@ -1,0 +1,41 @@
+Removed Pin From Net: NetName=GPIO0 Pin=P1_1-1
+Removed Pin From Net: NetName=GPIO1 Pin=P1_1-2
+Removed Pin From Net: NetName=GPIO2 Pin=P1_1-3
+Removed Pin From Net: NetName=GPIO3 Pin=P1_2-1
+Removed Pin From Net: NetName=GPIO4 Pin=P1_2-2
+Removed Pin From Net: NetName=GPIO5 Pin=P1_2-3
+Removed Pin From Net: NetName=GPIO6 Pin=P1_2-4
+Removed Pin From Net: NetName=GPIO7 Pin=P1_2-5
+Removed Pin From Net: NetName=GPIO8 Pin=P1_2-6
+Removed Pin From Net: NetName=GPIO9 Pin=P1_2-7
+Removed Pin From Net: NetName=GPIO10 Pin=P1_2-8
+Removed Pin From Net: NetName=GPIO11 Pin=P1_2-9
+Removed Pin From Net: NetName=GPIO12 Pin=P1_2-10
+Removed Pin From Net: NetName=5V Pin=P2_1-1
+Removed Pin From Net: NetName=3V3 Pin=P2_1-2
+Removed Pin From Net: NetName=GND Pin=P2_1-3
+Removed Pin From Net: NetName=CANH Pin=P2_2-9
+Add component: Footprint Not Found CAPACITOR_0402
+Add Pin To Net: Unknown Pin: Pin C7R-1
+Add Pin To Net: Unknown Pin: Pin C7R-2
+Added Pin To Net: NetName=5V Pin=P1_1-1
+Added Pin To Net: NetName=3V3 Pin=P1_1-2
+Added Pin To Net: NetName=GND Pin=P1_1-3
+Added Pin To Net: NetName=GPIO0 Pin=P1_2-1
+Added Pin To Net: NetName=GPIO1 Pin=P1_2-2
+Added Pin To Net: NetName=GPIO2 Pin=P1_2-3
+Added Pin To Net: NetName=GPIO3 Pin=P1_2-4
+Added Pin To Net: NetName=GPIO4 Pin=P1_2-5
+Added Pin To Net: NetName=GPIO5 Pin=P1_2-6
+Added Pin To Net: NetName=GPIO6 Pin=P1_2-7
+Added Pin To Net: NetName=GPIO7 Pin=P1_2-8
+Added Pin To Net: NetName=GPIO8 Pin=P1_2-9
+Added Pin To Net: NetName=GPIO9 Pin=P1_2-10
+Added Pin To Net: NetName=GPIO12 Pin=P2_1-1
+Added Pin To Net: NetName=GPIO11 Pin=P2_1-2
+Added Pin To Net: NetName=GPIO10 Pin=P2_1-3
+Added Pin To Net: NetName=CANL Pin=P2_2-9
+Add Class Member: Failed to add class member : Component C7R 100nF Ceramic 6.3V
+Added Member To Class: ClassName=U_RP2040_C Member=Component R2R 27 Ohm 1% 1/16W
+Added Member To Class: ClassName=U_RP2040_C Member=Component R3R 27 Ohm 1% 1/16W
+Added Rule: Name=Schematic Supply Nets
