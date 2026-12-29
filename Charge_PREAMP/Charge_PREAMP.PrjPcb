@@ -187,23 +187,6 @@ GenerateClassCluster=0
 DocumentUniqueId=SMRVZBWI
 
 [Document9]
-DocumentPath=ChargePreAmp.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=0
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=RTFFFFSL
-
-[Document10]
 DocumentPath=Charge_PREAMP.PrjPcbStructure
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -220,7 +203,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document11]
+[Document10]
 DocumentPath=Charge_PREAMP.Annotation
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -237,7 +220,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document12]
+[Document11]
 DocumentPath=Pcb_2layer_4x4_Template 12,6.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -253,6 +236,10 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=UUYZHJUG
+
+[GeneratedDocument1]
+DocumentPath=Project Outputs for Charge_PREAMP\Design Rule Check - Pcb_2layer_4x4_Template 12,6.html
+DItemRevisionGUID=
 
 [Parameter1]
 Name=BoardRevision
