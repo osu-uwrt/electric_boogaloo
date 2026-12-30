@@ -1,6 +1,8 @@
-Record=TopLevelDocument|FileName=Connectors.SchDoc|SheetNumber=1
-Record=SheetSymbol|SourceDocument=Connectors.SchDoc|Designator=U_PD_MK2_Power|SchDesignator=U_PD_MK2_Power|FileName=Power.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=Power.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
-Record=NoMainPathDocument|SourceDocument=Connectors.SchDoc|FileName=Kill_Switch_venus.SchDoc|SheetNumber=3
-Record=NoMainPathDocument|SourceDocument=Connectors.SchDoc|FileName=Microcontroller_Venus.SchDoc|SheetNumber=4
-Record=NoMainPathDocument|SourceDocument=Connectors.SchDoc|FileName=RP2040.SchDot|SheetNumber=1
-Record=NoMainPathDocument|SourceDocument=Connectors.SchDoc|FileName=RP2040_with_CAN.SchDot|SheetNumber=1
+Record=TopLevelDocument|FileName=Connector_Venus.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=Connector_Venus.SchDoc|Designator=U_Balancing_Venus|SchDesignator=U_Balancing_Venus|FileName=Balancing_Venus.SchDoc|SheetNumber=5|SymbolType=Normal|RawFileName=Balancing_Venus.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=Connector_Venus.SchDoc|Designator=U_PD_MK2_Circuits|SchDesignator=U_PD_MK2_Circuits|FileName=MCU_Venus.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=MCU_Venus.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=Connector_Venus.SchDoc|Designator=U_PD_MK2_Killswitch|SchDesignator=U_PD_MK2_Killswitch|FileName=Killswitch_Venus.SchDoc|SheetNumber=4|SymbolType=Normal|RawFileName=Killswitch_Venus.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=Connector_Venus.SchDoc|Designator=U_PD_MK2_Power|SchDesignator=U_PD_MK2_Power|FileName=Power_Venus.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=Power_Venus.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=MCU_Venus.SchDoc|Designator=U_RP2040_with_CAN|SchDesignator=U_RP2040_with_CAN|FileName=RP2040_with_CAN.SchDot|SheetNumber= |SymbolType=Device Sheet|RawFileName=RP2040_with_CAN|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=RP2040_with_CAN.SchDot|Designator=U_RP2040_C|SchDesignator=U_RP2040_C|FileName=RP2040.SchDot|SheetNumber= |SymbolType=Device Sheet|RawFileName=RP2040|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=NoMainPathDocument|SourceDocument=Connector_Venus.SchDoc|FileName=Power_full.SchDoc|SheetNumber=6

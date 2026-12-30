@@ -1,0 +1,19 @@
+Added Component: Designator=PS2(CONV_I6A4W020A033V-001-R)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/I6A4W020A033V-001-R/TDK-Lambda%20Americas%20Inc./view-part/1737324/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TDK-Lambda Americas"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "I6A4W020A033V-001-R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DIP-8 TDK-Lambda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/I6A4W020A033V-001-R/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/I6A4W020A033V-001-R/TDK-Lambda%20Americas%20Inc./view-part/1737324/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=Vreg Pin=PS2-1
+Added Pin To Net: NetName=GND Pin=PS2-2
+Added Pin To Net: NetName=GND Pin=PS2-3
+Added Pin To Net: NetName=GND Pin=PS2-4
+Added Pin To Net: NetName=NetPS2_6 Pin=PS2-6
+Added Pin To Net: NetName=5V Pin=PS2-7
+Added Pin To Net: NetName=5V Pin=PS2-8
+Add Net: Net with name "15V" already exists
+Added Member To Class: ClassName=U_PD_MK2_Power Member=Component PS2 I6A4W020A033V-001-R

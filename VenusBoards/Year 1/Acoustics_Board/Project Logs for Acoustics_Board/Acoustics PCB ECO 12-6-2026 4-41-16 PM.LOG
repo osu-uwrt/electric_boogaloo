@@ -1,0 +1,30 @@
+Removed Pin From Net: NetName=GND Pin=C7-1
+Removed Pin From Net: NetName=GND Pin=C8-1
+Removed Pin From Net: NetName=AVDD Pin=R15-1
+Removed Member From Class: ClassName=ADC Member=C7
+Removed Member From Class: ClassName=ADC Member=C8
+Removed Member From Class: ClassName=ADC Member=R15
+Removed Member From Class: ClassName=ADC Member=R16
+Removed Member From Class: ClassName=ADC Member=R17
+Change Footprint: Footprint Not Found INDPM110100X400N
+Change Footprint: Footprint Not Found SRN4018220M
+Change Footprint: Footprint Not Found RESC1608X55N
+Change Footprint: Footprint Not Found RESC1608X55N
+Change Footprint: Footprint Not Found RESC1608X55N
+Add component: Footprint Not Found MFLSMF20033X2
+Add Pin To Net: Unknown Pin: Pin F1-1
+Add Pin To Net: Unknown Pin: Pin F1-2
+Added Pin To Net: NetName=NetR1_2 Pin=U2-1
+Added Pin To Net: NetName=NetR1_2 Pin=U2-4
+Change Net Name : Old Net Name=AVDD New Net Name=AVDD1
+Change Net Name : Old Net Name=NetC3_1 New Net Name=AINM_CH3
+Change Net Name : Old Net Name=NetC3_2 New Net Name=AINP_CH3
+Change Net Name : Old Net Name=NetC4_1 New Net Name=AINM_CH2
+Change Net Name : Old Net Name=NetC4_2 New Net Name=AINP_CH2
+Change Net Name : Old Net Name=NetR1_2 New Net Name=REFIO
+Change Net Name : Old Net Name=NetR7_2 New Net Name=CH3_SDO
+Change Net Name : Old Net Name=NetR9_2 New Net Name=CH2_SDO
+Change Net Name : Old Net Name=NetR10_1 New Net Name=SDI_1
+Change Net Name : Old Net Name=NetR12_2 New Net Name=CS1
+Add Class Member: Failed to add class member : Component F1 2A / 30V
+Added Rule: Name=Schematic Supply Nets_3

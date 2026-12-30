@@ -1,0 +1,5 @@
+Added Component: Designator=TP29(TESTPOINT_1.2MM)
+Add component (AddParameter): Name = "Made By"; Value = "Robert Pafford"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=HydrophoneInFiltered Pin=TP29-TP
+Added Pin To Net: NetName=NetR8_1 Pin=U13-2
+Added Member To Class: ClassName=U_Receiving Member=Component TP29 PCB Test Point

@@ -1,0 +1,59 @@
+Change Footprint: Footprint Not Found INDPM110100X400N
+Change Footprint: Footprint Not Found SRN4018220M
+Change Footprint: Footprint Not Found RESC1608X55N
+Change Footprint: Footprint Not Found RESC1608X55N
+Change Footprint: Footprint Not Found RESC1608X55N
+Add component: Footprint Not Found MFLSMF20033X2
+Added Pin To Net: NetName=NetC9_2 Pin=C9-1
+Add Pin To Net: Unknown Pin: Pin F1-1
+Add Pin To Net: Unknown Pin: Pin F1-2
+Added Pin To Net: NetName=NetC9_2 Pin=R18-1
+Added Pin To Net: NetName=NetC9_2 Pin=U2-16
+Change Net Name : Old Net Name=Filters + ADC Analog 5V New Net Name=AVDD
+Change Net Name : Old Net Name=NetC9_2 New Net Name=AINM_CH4
+Change Net Name : Old Net Name=NetC10_1 New Net Name=AINM_CH1
+Change Net Name : Old Net Name=NetC10_2 New Net Name=AINP_CH1
+Change Net Name : Old Net Name=NetR15_2 New Net Name=REFIO_CH1
+Change Net Name : Old Net Name=NetR21_2 New Net Name=CH1_SDO
+Change Net Name : Old Net Name=NetR23_2 New Net Name=CH4_SDO
+Change Net Name : Old Net Name=NetR24_1 New Net Name=SDI_2
+Change Net Name : Old Net Name=NetR26_2 New Net Name=CS2
+Added Member To Class: ClassName=ADC Member=Component C1 CL21B106KOQNNNE
+Added Member To Class: ClassName=ADC Member=Component C2 CL21B106KOQNNNE
+Added Member To Class: ClassName=ADC Member=Component C3 GRM2195C1H103JA01D
+Added Member To Class: ClassName=ADC Member=Component C4 GRM2195C1H103JA01D
+Added Member To Class: ClassName=ADC Member=Component C5 10uF Ceramic 6.3V
+Added Member To Class: ClassName=ADC Member=Component C6 10uF Ceramic 6.3V
+Added Member To Class: ClassName=ADC Member=Component C7 CL21B106KOQNNNE
+Added Member To Class: ClassName=ADC Member=Component C8 CL21B106KOQNNNE
+Added Member To Class: ClassName=ADC Member=Component C9 GRM2195C1H103JA01D
+Added Member To Class: ClassName=ADC Member=Component C10 GRM2195C1H103JA01D
+Added Member To Class: ClassName=ADC Member=Component C12 10uF Ceramic 6.3V
+Add Class Member: Failed to add class member : Component F1 2A / 30V
+Added Member To Class: ClassName=Connectors Member=Component J1 10164227-1004A1RLF
+Added Member To Class: ClassName=Connectors Member=Component J2 10164227-1004A1RLF
+Added Member To Class: ClassName=ADC Member=Component R1 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R2 100m
+Added Member To Class: ClassName=ADC Member=Component R3 100m
+Added Member To Class: ClassName=ADC Member=Component R4 RMCF0603FT10R0
+Added Member To Class: ClassName=ADC Member=Component R5 RMCF0603FT10R0
+Added Member To Class: ClassName=ADC Member=Component R8 RMCF0603FT10R0
+Added Member To Class: ClassName=ADC Member=Component R10 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R13 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R14 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R15 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R16 100m
+Added Member To Class: ClassName=ADC Member=Component R17 100m
+Added Member To Class: ClassName=ADC Member=Component R18 RMCF0603FT10R0
+Added Member To Class: ClassName=ADC Member=Component R20 RMCF0603FT10R0
+Added Member To Class: ClassName=ADC Member=Component R21 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R22 RMCF0603FT10R0
+Added Member To Class: ClassName=ADC Member=Component R23 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R24 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R25 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R26 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R28 0 Ohm 1% 1/16W
+Added Member To Class: ClassName=ADC Member=Component R48 RMCF0603FT10R0
+Added Member To Class: ClassName=ADC Member=Component U1 ADS7253IRTET
+Added Member To Class: ClassName=ADC Member=Component U2 ADS7253IRTET
+Added Rule: Name=Schematic Supply Nets_6

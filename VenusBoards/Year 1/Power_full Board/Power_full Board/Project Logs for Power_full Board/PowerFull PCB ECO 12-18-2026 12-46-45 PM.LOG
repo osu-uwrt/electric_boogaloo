@@ -1,0 +1,65 @@
+Added Component: Designator=J10(CONN_MOLEX_MICROFIT+_6_POS_R/A)
+Add component (AddParameter): Name = "Color"; Value = "Black"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Configuration"; Value = "R/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Per Pin"; Value = "12.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Molex"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "3.0mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "900-2125280600-ND"; VariantName = "[No Variations]"
+Added Component: Designator=J11(CONN_MOLEX_MICROFIT+_4_POS_R/A - duplicate)
+Add component (AddParameter): Name = "Color"; Value = "Black"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Configuration"; Value = "R/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Per Pin"; Value = "12.5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Molex"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "3.0mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "900-2125280400-ND"; VariantName = "[No Variations]"
+Added Component: Designator=J13(SAMESKY_SSK01-MPH-254-A10)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SSK01-MPH-254-A10/Same+Sky/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Same Sky (Formerly CUI Devices)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SSK01-MPH-254-A10"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SSK01-MPH-254-A10/Same+Sky/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J14(SAMESKY_SSK01-MPH-254-A10)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SSK01-MPH-254-A10/Same+Sky/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Same Sky (Formerly CUI Devices)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SSK01-MPH-254-A10"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SSK01-MPH-254-A10/Same+Sky/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetF2_2 Pin=J10-1
+Added Pin To Net: NetName=GND Pin=J10-2
+Added Pin To Net: NetName=CANL Pin=J10-3
+Added Pin To Net: NetName=NetF3_2 Pin=J10-4
+Added Pin To Net: NetName=NetF4_2 Pin=J10-5
+Added Pin To Net: NetName=CANH Pin=J10-6
+Added Pin To Net: NetName=GND Pin=J11-1
+Added Pin To Net: NetName=GND Pin=J11-2
+Added Pin To Net: NetName=SERVO_5V Pin=J11-3
+Added Pin To Net: NetName=12V Pin=J11-4
+Added Pin To Net: NetName=Vreg Pin=J13-1
+Added Pin To Net: NetName=12V Pin=J13-2
+Added Pin To Net: NetName=5V Pin=J13-3
+Added Pin To Net: NetName=3V3_RP2CAN Pin=J13-4
+Added Pin To Net: NetName=GND Pin=J13-5
+Added Pin To Net: NetName=GND Pin=J13-6
+Added Pin To Net: NetName=GND Pin=J13-7
+Added Pin To Net: NetName=GND Pin=J13-8
+Added Pin To Net: NetName=GND Pin=J13-9
+Added Pin To Net: NetName=GND Pin=J13-10
+Added Pin To Net: NetName=Vreg Pin=J14-1
+Added Pin To Net: NetName=12V Pin=J14-2
+Added Pin To Net: NetName=5V Pin=J14-3
+Added Pin To Net: NetName=3V3_RP2CAN Pin=J14-4
+Added Pin To Net: NetName=GND Pin=J14-5
+Added Pin To Net: NetName=GND Pin=J14-6
+Added Pin To Net: NetName=GND Pin=J14-7
+Added Pin To Net: NetName=GND Pin=J14-8
+Added Pin To Net: NetName=GND Pin=J14-9
+Added Pin To Net: NetName=GND Pin=J14-10
+Add Net: Net with name "15V" already exists
+Added Member To Class: ClassName=Connector_Venus Member=Component J10 Microfit+ R/A
+Added Member To Class: ClassName=Connector_Venus Member=Component J11 Microfit+ R/A
+Added Member To Class: ClassName=Connector_Venus Member=Component J13 SSK01-MPH-254-A10
+Added Member To Class: ClassName=Connector_Venus Member=Component J14 SSK01-MPH-254-A10

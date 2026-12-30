@@ -1,0 +1,63 @@
+Added Component: Designator=J10(CONN_MOLEX_MICROFIT+_6_POS_R/A)
+Add component (AddParameter): Name = "Color"; Value = "Black"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Configuration"; Value = "R/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Per Pin"; Value = "12.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Molex"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "3.0mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "900-2125280600-ND"; VariantName = "[No Variations]"
+Added Component: Designator=J11(CONN_MOLEX_MICROFIT+_4_POS_R/A - duplicate)
+Add component (AddParameter): Name = "Color"; Value = "Black"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Configuration"; Value = "R/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Per Pin"; Value = "12.5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Molex"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "3.0mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "900-2125280400-ND"; VariantName = "[No Variations]"
+Add component: Footprint Not Found SAMESKY_SSK01-MPH-254-A10
+Add component: Footprint Not Found SAMESKY_SSK01-MPH-254-A10
+Added Pin To Net: NetName=NetQ7_D Pin=J7-1
+Added Pin To Net: NetName=NetQ7_D Pin=J7-2
+Added Pin To Net: NetName=NetQ9_D Pin=J8-1
+Added Pin To Net: NetName=NetQ9_D Pin=J8-2
+Added Pin To Net: NetName=NetF2_2 Pin=J10-1
+Added Pin To Net: NetName=GND Pin=J10-2
+Added Pin To Net: NetName=CANL Pin=J10-3
+Added Pin To Net: NetName=NetF3_2 Pin=J10-4
+Added Pin To Net: NetName=NetF4_2 Pin=J10-5
+Added Pin To Net: NetName=CANH Pin=J10-6
+Added Pin To Net: NetName=GND Pin=J11-1
+Added Pin To Net: NetName=GND Pin=J11-2
+Added Pin To Net: NetName=SERVO_5V Pin=J11-3
+Added Pin To Net: NetName=12V Pin=J11-4
+Add Pin To Net: Unknown Pin: Pin J13-1
+Add Pin To Net: Unknown Pin: Pin J13-2
+Add Pin To Net: Unknown Pin: Pin J13-3
+Add Pin To Net: Unknown Pin: Pin J13-4
+Add Pin To Net: Unknown Pin: Pin J13-5
+Add Pin To Net: Unknown Pin: Pin J13-6
+Add Pin To Net: Unknown Pin: Pin J13-7
+Add Pin To Net: Unknown Pin: Pin J13-8
+Add Pin To Net: Unknown Pin: Pin J13-9
+Add Pin To Net: Unknown Pin: Pin J13-10
+Add Pin To Net: Unknown Pin: Pin J14-1
+Add Pin To Net: Unknown Pin: Pin J14-2
+Add Pin To Net: Unknown Pin: Pin J14-3
+Add Pin To Net: Unknown Pin: Pin J14-4
+Add Pin To Net: Unknown Pin: Pin J14-5
+Add Pin To Net: Unknown Pin: Pin J14-6
+Add Pin To Net: Unknown Pin: Pin J14-7
+Add Pin To Net: Unknown Pin: Pin J14-8
+Add Pin To Net: Unknown Pin: Pin J14-9
+Add Pin To Net: Unknown Pin: Pin J14-10
+Change Net Name : Old Net Name=NetQ7_D New Net Name=NetJ7_1
+Change Net Name : Old Net Name=NetQ9_D New Net Name=NetJ8_1
+Add Net: Net with name "15V" already exists
+Added Member To Class: ClassName=Connector_Venus Member=Component J10 Microfit+ R/A
+Added Member To Class: ClassName=Connector_Venus Member=Component J11 Microfit+ R/A
+Add Class Member: Failed to add class member : Component J13 SSK01-MPH-254-A10
+Add Class Member: Failed to add class member : Component J14 SSK01-MPH-254-A10
+Added Room: Name=U_RP2040_C
+Added Room: Name=U_RP2040_with_CAN
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_2
