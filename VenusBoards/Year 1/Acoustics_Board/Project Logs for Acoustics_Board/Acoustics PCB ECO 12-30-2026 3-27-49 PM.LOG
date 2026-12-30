@@ -1,0 +1,38 @@
+Change Component Footprint: Designator=C26 Old Footprint=FP-MK325A-MFG New Footprint=FP-0603B104K500CT-IPC_C
+Change Component Comment : Designator=C47 Old Comment=4.7uF New Comment=4.7nF
+Change Component Comment : Designator=C26 Old Comment=10uF New Comment=0.1uF
+Change Component Comment : Designator=U7 Old Comment=LP2985-50DBVRG4 New Comment=LP2985-50DBVR
+Change Component Comment : Designator=U8 Old Comment=OPA376AIDBVR New Comment=OPA376AIDBVT
+Change Component Comment : Designator=U6 Old Comment=TPS54560BDDAR New Comment=TPS54560BDDA
+Change Component Comment : Designator=U5 Old Comment=TPS560430XFDBVR New Comment=TPS560430XFDBVT
+Change Managed Component Library Link : Designator=C26 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=2C1D1518-5C7C-42DD-BFD3-CE278F0E5B20 New ItemGUID=C21E4F0D-19A3-4C7C-AF90-DF8FFAC435A5 Old RevisionGUID=012448B5-D0DB-43EE-A314-90BDAC0AEA33 New RevisionGUID=88144DCD-2ED3-4586-8A66-E549E836F5A1
+Change component parameters: Designator = "C26" ("C26"); Footprint = "FP-MK325A-MFG"; UniqueID = "\BDPNLXEU" ("\BDPNLXEU")
+Change component parameters (AddParameter): Name = "Capacitance"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Imperial)"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Metric)"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Depth"; Value = "0.8mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "Lead Free"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = "1.6mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "-"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating (DC)"; Value = "50V"; VariantName = "[No Variations]"
+Added Component: Designator=F1(MFLSMF20033X2)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.bourns.com/docs/product-datasheets/mf-lsmf.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1.6mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Bourns"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "MF-LSMF200/33X-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VBUS Pin=F1-1
+Added Pin To Net: NetName=VIN_PROT Pin=F1-2
+Added Member To Class: ClassName=Power_ACOUSTIC Member=Component F1 2A / 30V
