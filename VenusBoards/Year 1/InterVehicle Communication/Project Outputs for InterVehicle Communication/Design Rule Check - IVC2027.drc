@@ -1,39 +1,13 @@
 Protel Design System Design Rule Check
 PCB File : C:\Users\debro\Documents\UWRT\electric_boogaloo\VenusBoards\Year 1\InterVehicle Communication\IVC2027.PcbDoc
 Date     : 1/1/2027
-Time     : 1:42:34 AM
+Time     : 10:21:02 PM
 
 Processing Rule : Clearance Constraint (Gap=7.874mil) (All),(All)
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-A(2708.189mil,2905.669mil) on Multi-Layer And Polygon Region (1 hole(s)) Top Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-A(2708.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-B(2748.189mil,2705.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-B(2748.189mil,2705.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-C(2668.189mil,2705.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-C(2668.189mil,2705.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-D(2608.189mil,2905.669mil) on Multi-Layer And Polygon Region (0 hole(s)) Top Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-D(2608.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-E(2608.189mil,2780.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-F(2808.189mil,2905.669mil) on Multi-Layer And Polygon Region (1 hole(s)) Top Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-F(2808.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-G(2808.189mil,2780.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
-   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-G(2808.189mil,2780.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer 
-Rule Violations :13
+Rule Violations :0
 
 Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
-   Violation between Short-Circuit Constraint: Between Pad J1R-A(2708.189mil,2905.669mil) on Multi-Layer And Polygon Region (1 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-A(2708.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-B(2748.189mil,2705.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-B(2748.189mil,2705.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-C(2668.189mil,2705.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-C(2668.189mil,2705.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-D(2608.189mil,2905.669mil) on Multi-Layer And Polygon Region (0 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-D(2608.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-E(2608.189mil,2780.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-F(2808.189mil,2905.669mil) on Multi-Layer And Polygon Region (1 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-F(2808.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-G(2808.189mil,2780.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
-   Violation between Short-Circuit Constraint: Between Pad J1R-G(2808.189mil,2780.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
-Rule Violations :13
+Rule Violations :0
 
 Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net NetC1_1 Between Pad F1-2(4301.48mil,2039mil) on Top Layer And Pad C1-1(4565.48mil,1974mil) on Top Layer 
@@ -64,7 +38,7 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net NetC28_1 Between Pad R27-1(1758.5mil,1190mil) on Top Layer And Pad C28-1(1760mil,1120mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC28_1 Between Pad C28-1(1760mil,1120mil) on Top Layer And Pad SB9-2(1830mil,1103.5mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC27_2 Between Pad U9-8(1685mil,1042.283mil) on Top Layer And Pad C28-2(1690mil,1120mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad D5-2(1395mil,3018.15mil) on Top Layer And Pad C3R-2(1580.827mil,2866.299mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad D5-2(1395mil,3017.15mil) on Top Layer And Pad C3R-2(1580.827mil,2866.299mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad C4-2(5905.583mil,1151mil) on Bottom Layer And Pad R2-2(6305mil,984.5mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net 5V Between Pad C5-1(4523.521mil,1700mil) on Top Layer And Pad L2-1(5147.189mil,2143mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net 5V Between Pad U2-3(4520mil,1605mil) on Top Layer And Pad C5-1(4523.521mil,1700mil) on Top Layer 
@@ -80,13 +54,9 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net NetD3_2 Between Pad R1-1(6380mil,1051.5mil) on Top Layer And Pad D3-2(6380mil,1113mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net +5 Between Pad U3-6(4617mil,2339mil) on Multi-Layer And Pad D4-1(5710mil,2435mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetD4_2 Between Pad R3-1(5710mil,2303.5mil) on Top Layer And Pad D4-2(5710mil,2365mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net USB_N Between Pad J3-2(1220.315mil,2975.591mil) on Top Layer And Pad D5-1(1432.402mil,3018.15mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net USB_N Between Pad D5-1(1432.402mil,3018.15mil) on Top Layer And Track (1485mil,2971.233mil)(1632.848mil,2971.233mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad J3-6(1215.394mil,3072.047mil) on Top Layer And Pad D5-2(1395mil,3018.15mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 5V Between Pad Q1-3(1379mil,1861mil) on Top Layer And Pad D5-5(1395mil,2911.85mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 5V Between Pad D5-5(1395mil,2911.85mil) on Top Layer And Via (2590.079mil,3173.386mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net USB_P Between Pad J3-3(1220.315mil,2950mil) on Top Layer And Pad D5-6(1432.402mil,2911.85mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net USB_P Between Pad D5-6(1432.402mil,2911.85mil) on Top Layer And Track (1480mil,2953.359mil)(1632.848mil,2953.359mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J3-6(1215.394mil,3072.047mil) on Top Layer And Pad D5-2(1395mil,3017.15mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V Between Pad Q1-3(1379mil,1861mil) on Top Layer And Pad D5-5(1395mil,2910.85mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V Between Pad D5-5(1395mil,2910.85mil) on Top Layer And Via (2590.079mil,3173.386mil) from Top Layer to Bottom Layer 
    Violation between Un-Routed Net Constraint: Net 3V3_BT Between Pad D7-1(4210mil,1770mil) on Top Layer And Pad SB3-1(4290mil,1768.5mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net 3V3_BT Between Pad U14-23(2721.89mil,1465.827mil) on Top Layer And Pad D7-1(4210mil,1770mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetD7_2 Between Pad R29-1(4135mil,1701.5mil) on Top Layer And Pad D7-2(4210mil,1700mil) on Top Layer 
@@ -95,7 +65,6 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net NetDNP2_1 Between Pad DNP2-1(1826mil,3074mil) on Top Layer And Pad U1R-40(1897.165mil,2907.146mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetDNP2_2 Between Pad DNP2-2(1826mil,3036.598mil) on Top Layer And Pad U1R-41(1881.417mil,2907.146mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net V+ Between Pad J2-3(3547.598mil,2725mil) on Multi-Layer And Pad F1-1(4186.52mil,2039mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net TransducerOut Between Pad TP15-TP(1175mil,2600mil) on Top Layer And Pad J1-1(1722.323mil,3932.598mil) on Multi-Layer 
    Violation between Un-Routed Net Constraint: Net 5V Between Via (2590.079mil,3173.386mil) from Top Layer to Bottom Layer And Pad J2-2(3547.598mil,2890.354mil) on Multi-Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad J3-6(1215.394mil,3072.047mil) on Top Layer And Pad J3-5(1220.315mil,2898.819mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad J3-7(1215.394mil,2827.953mil) on Top Layer And Pad J3-5(1220.315mil,2898.819mil) on Top Layer 
@@ -116,7 +85,6 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net AmpedSignal Between Pad R13-2(2215mil,1727.087mil) on Top Layer And Pad TP11-TP(2215mil,1790mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net AmpedSignal Between Pad U5-6(2050mil,1742.283mil) on Top Layer And Pad R13-2(2215mil,1727.087mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetR14_1 Between Pad R14-1(818.5mil,1647mil) on Bottom Layer And Pad R15-2(818.5mil,1723mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net TransducerOut Between Pad R15-1(885.5mil,1723mil) on Bottom Layer And Pad U8-6(961mil,1773.268mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetR14_1 Between Pad U8-2(761mil,1773.268mil) on Top Layer And Pad R15-2(818.5mil,1723mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net AmpedSignal Between Pad U8-1(711mil,1773.268mil) on Top Layer And Pad R16-2(818.5mil,1571mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net NetC17_2 Between Pad R17-1(1315mil,916.299mil) on Top Layer And Pad U9-1(1385mil,827.716mil) on Top Layer 
@@ -172,7 +140,7 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net AudioSig Between Pad TP10-TP(2050mil,1455mil) on Top Layer And Pad TP8-TP(2085mil,1020mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net AudioSig Between Pad TP10-TP(2050mil,1455mil) on Top Layer And Pad U5-3(2050mil,1527.716mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC18_2 Between Pad TP13-TP(1380mil,1110mil) on Top Layer And Pad U9-14(1385mil,1042.283mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net TransducerOut Between Pad U11-2(941mil,2270mil) on Bottom Layer And Pad TP15-TP(1175mil,2600mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net TransducerOut Between Track (940mil,2270mil)(940mil,2282.787mil) on Bottom Layer And Pad TP15-TP(1052mil,2482mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC27_2 Between Pad U9-8(1685mil,1042.283mil) on Top Layer And Pad TP17-TP(1755mil,1045mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net TempShtdwnState Between Pad TP18-TP(1510mil,2095mil) on Top Layer And Pad U1R-11(2023.15mil,2636.476mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net TempShtdwnState Between Track (1412mil,2089mil)(1414.5mil,2086.5mil) on Top Layer And Pad TP18-TP(1510mil,2095mil) on Top Layer 
@@ -190,8 +158,6 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net NetTP7_TP Between Pad U4-4(2262.244mil,747.598mil) on Top Layer And Pad TP7-TP(2325mil,750mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetTP7_TP Between Pad TP7-TP(2325mil,750mil) on Top Layer And Pad U7-3(2345mil,977.402mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net OutputSelect Between Pad TP9-TP(2030mil,705mil) on Top Layer And Pad U4-2(2167.756mil,785mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net TransducerOut Between Pad U10-1(941mil,1881mil) on Bottom Layer And Pad U11-2(941mil,2270mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net TransducerOut Between Pad U10-1(941mil,1881mil) on Bottom Layer And Pad U8-6(961mil,1773.268mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net -24 Between Track (852mil,1568mil)(852mil,1650mil) on Top Layer And Pad U12-2(1228.5mil,1559mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad U14-16(2946.299mil,1654.803mil) on Top Layer And Pad U14-51(3123.465mil,1178.425mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad U14-51(3123.465mil,1178.425mil) on Top Layer And Pad U14-50(3536.85mil,1080mil) on Top Layer 
@@ -209,6 +175,7 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net GND Between Pad U6-4(2170mil,977.402mil) on Top Layer And Pad U7-4(2435mil,977.402mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net +5 Between Pad U7-1(2345mil,902.598mil) on Bottom Layer And Track (3697.558mil,832mil)(4300mil,832mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net -5 Between Pad U7-2(2345mil,940mil) on Bottom Layer And Track (3686.153mil,912mil)(4278mil,912mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net TransducerOut Between Track (887mil,1727mil)(941mil,1781mil) on Bottom Layer And Pad U8-6(961mil,1773.268mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC17_2 Between Pad U9-1(1385mil,827.716mil) on Top Layer And Pad U9-2(1435mil,827.716mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetU9_6 Between Pad U9-6(1635mil,827.716mil) on Top Layer And Pad U9-7(1685mil,827.716mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC27_2 Between Pad U9-9(1635mil,1042.283mil) on Top Layer And Pad U9-8(1685mil,1042.283mil) on Top Layer 
@@ -220,15 +187,15 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Track (2887.327mil,2747.889mil)(2887.327mil,3043.893mil) on Bottom Layer Dead Copper - Net Not Assigned.
    Violation between Un-Routed Net Constraint: Via (2786.929mil,3094.646mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
    Violation between Un-Routed Net Constraint: Via (2860mil,2720mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
-Rule Violations :184
+Rule Violations :177
 
 Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
 Rule Violations :0
 
-Processing Rule : Width Constraint (Min=3.543mil) (Max=196.85mil) (Preferred=10mil) (All)
+Processing Rule : Width Constraint (Min=3.543mil) (Max=196.85mil) (Preferred=20mil) (All)
 Rule Violations :0
 
-Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
 Rule Violations :0
 
 Processing Rule : Minimum Annular Ring (Minimum=5.118mil) (All)
@@ -245,12 +212,10 @@ Processing Rule : Minimum Annular Ring (Minimum=11.811mil) (IsPad)
 Rule Violations :7
 
 Processing Rule : Acute Angle Constraint (Minimum=60.000) (All)
-   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Track (537mil,999mil)(1001mil,535mil) on Bottom Layer And Track (968mil,571mil)(968mil,675mil) on Bottom Layer (Angle = 45.000)
    Violation between Acute Angle Constraint: (45.000 < 60.000) Between Track (3659mil,3690mil)(3710.882mil,3690mil) on Top Layer And Track (3664mil,3690mil)(3712.52mil,3641.48mil) on Top Layer (Angle = 45.000)
-   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Track (398mil,847mil)(850mil,395mil) on Bottom Layer And Track (812mil,446mil)(812mil,566mil) on Bottom Layer (Angle = 45.000)
    Violation between Acute Angle Constraint: (45.000 < 60.000) Between Pad C3-1(5056mil,1278.709mil) on Top Layer And Track (5061mil,1278mil)(5109mil,1278mil) on Top Layer (Angle = 45.000)
    Violation between Acute Angle Constraint: (45.971 < 60.000) Between Pad R8-1(3432.315mil,3736mil) on Top Layer And Track (3432.315mil,3736mil)(3432.315mil,3779.685mil) on Top Layer (Angle = 45.971)
-Rule Violations :5
+Rule Violations :3
 
 Processing Rule : Hole Size Constraint (Min=19.685mil) (Max=248.031mil) (IsPad)
 Rule Violations :0
@@ -482,11 +447,9 @@ Processing Rule : Silk to Silk (Clearance=3mil) (All),(All)
 Rule Violations :119
 
 Processing Rule : Net Antennae (Tolerance=0mil) (All)
-   Violation between Net Antennae: Track (1480mil,2953.359mil)(1632.848mil,2953.359mil) on Top Layer 
-   Violation between Net Antennae: Track (1485mil,2971.233mil)(1632.848mil,2971.233mil) on Top Layer 
    Violation between Net Antennae: Track (3686.153mil,912mil)(4278mil,912mil) on Top Layer 
    Violation between Net Antennae: Track (3697.558mil,832mil)(4300mil,832mil) on Top Layer 
-Rule Violations :4
+Rule Violations :2
 
 Processing Rule : Board Clearance Constraint (Gap=0mil) (All)
    Violation between Board Outline Clearance(Outline Edge): (Collision < 7.874mil) Between Board Edge And Text "U3" (4507mil,2589mil) on Top Overlay 
@@ -496,6 +459,6 @@ Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (
 Rule Violations :0
 
 
-Violations Detected : 438
+Violations Detected : 401
 Waived Violations : 0
-Time Elapsed        : 00:00:01
+Time Elapsed        : 00:00:02
