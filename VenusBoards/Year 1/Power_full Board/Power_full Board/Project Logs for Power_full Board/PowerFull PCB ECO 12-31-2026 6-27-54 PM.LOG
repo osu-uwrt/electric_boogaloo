@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=15V Pin=F3-1
+Change Component Description : Designator=F2 Old Description=Bel Fuse New Description=Bel Fuse  | 15A | 32V DC | SMD | Fast Blow | 1206
+Change Component Description : Designator=F3 Old Description=Bel Fuse New Description=Bel Fuse  | 15A | 32V DC | SMD | Fast Blow | 1206
+Change Component Description : Designator=F4 Old Description=Bel Fuse New Description=Bel Fuse  | 15A | 32V DC | SMD | Fast Blow | 1206
+Added Pin To Net: NetName=V_meas_N Pin=U1R-39
+Change Net Name : Old Net Name=V_meas_N New Net Name=V_meas_S
+Add Net: Net with name "15V" already exists
+Added Member To Class: ClassName=U_PD_MK2_Power Member=Component PS2 I6A4W020A033V-001-R
+Added Member To Class: ClassName=U_PD_MK2_Circuits Member=Component U5 MCP3428-E/SL
+Added Member To Class: ClassName=U_Balancing_Venus Member=Component U10 LTC4412ES6TRPBF
+Added Room: Name=U_RP2040_C
+Added Room: Name=U_RP2040_with_CAN
