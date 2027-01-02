@@ -1,547 +1,501 @@
 Protel Design System Design Rule Check
 PCB File : C:\Users\debro\Documents\UWRT\electric_boogaloo\VenusBoards\Year 1\InterVehicle Communication\IVC2027.PcbDoc
-Date     : 12/28/2026
-Time     : 1:21:42 AM
+Date     : 1/1/2027
+Time     : 1:42:34 AM
 
-ERROR : More than 500 violations detected, DRC was stopped
+Processing Rule : Clearance Constraint (Gap=7.874mil) (All),(All)
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-A(2708.189mil,2905.669mil) on Multi-Layer And Polygon Region (1 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-A(2708.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-B(2748.189mil,2705.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-B(2748.189mil,2705.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-C(2668.189mil,2705.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-C(2668.189mil,2705.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-D(2608.189mil,2905.669mil) on Multi-Layer And Polygon Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-D(2608.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-E(2608.189mil,2780.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-F(2808.189mil,2905.669mil) on Multi-Layer And Polygon Region (1 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-F(2808.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-G(2808.189mil,2780.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 10mil) Between Hole of Pad J1R-G(2808.189mil,2780.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer 
+Rule Violations :13
 
 Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
-Rule Violations :0
+   Violation between Short-Circuit Constraint: Between Pad J1R-A(2708.189mil,2905.669mil) on Multi-Layer And Polygon Region (1 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-A(2708.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-B(2748.189mil,2705.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-B(2748.189mil,2705.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-C(2668.189mil,2705.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-C(2668.189mil,2705.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-D(2608.189mil,2905.669mil) on Multi-Layer And Polygon Region (0 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-D(2608.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-E(2608.189mil,2780.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-F(2808.189mil,2905.669mil) on Multi-Layer And Polygon Region (1 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-F(2808.189mil,2905.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-G(2808.189mil,2780.669mil) on Multi-Layer And Polygon Region (16 hole(s)) Bottom Layer Location : [X = 0mil][Y = 0mil]
+   Violation between Short-Circuit Constraint: Between Pad J1R-G(2808.189mil,2780.669mil) on Multi-Layer And Polygon Region (7 hole(s)) Top Layer Location : [X = 0mil][Y = 0mil]
+Rule Violations :13
 
 Processing Rule : Un-Routed Net Constraint ( (All) )
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C7-2(4697mil,2218mil) on Top Layer And Pad C10-1(4754mil,2218mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net -5 Between Pad C10-2(4824mil,2218mil) on Top Layer And Pad D2-2(9850mil,135mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net -5 Between Pad U3-4(4817mil,2339mil) on Multi-Layer And Pad C10-2(4824mil,2218mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +5 Between Pad C11-1(3763mil,3686mil) on Top Layer And Pad R7-1(3825mil,3652.685mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +5 Between Pad U13-8(3680.283mil,3663mil) on Top Layer And Pad C11-1(3763mil,3686mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C8R-2(2142.638mil,2752.022mil) on Bottom Layer And Pad C12R-2(2142.638mil,2811.181mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net HydrophoneIn Between Pad TP5-TP(3260mil,3795mil) on Top Layer And Pad C13-2(3320mil,3795mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net -5 Between Pad J4-3(2262.323mil,3716.063mil) on Multi-Layer And Pad C14-1(3388mil,3503mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net -5 Between Pad C14-1(3388mil,3503mil) on Top Layer And Pad U13-4(3465.716mil,3513mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +24 Between Pad U10-2(990mil,1791mil) on Bottom Layer And Pad C16-1(1880mil,1665mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC1_1 Between Pad F1-2(4301.48mil,2039mil) on Top Layer And Pad C1-1(4565.48mil,1974mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC1_1 Between Pad C1-1(4565.48mil,1974mil) on Top Layer And Pad L1-1(4741.394mil,1879mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C5-2(4436.479mil,1700mil) on Top Layer And Pad C1-2(4450.52mil,1974mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C1-2(4450.52mil,1974mil) on Top Layer And Via (4687mil,2185.5mil) from Top Layer to Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net -24 Between Pad U12-2(1228.5mil,1559mil) on Top Layer And Pad C12-1(1880mil,1610mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net -24 Between Pad C12-1(1880mil,1610mil) on Top Layer And Pad U5-4(2100mil,1527.716mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C12-2(1880mil,1540mil) on Top Layer And Pad C16-2(1880mil,1735mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C12-2(1880mil,1540mil) on Top Layer And Pad R12-2(1921.5mil,1450mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net +24 Between Pad C16-1(1880mil,1665mil) on Top Layer And Pad U5-7(2000mil,1742.283mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net +24 Between Track (922mil,1308.496mil)(938.496mil,1292mil) on Top Layer And Pad C16-1(1880mil,1665mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC17_1 Between Pad C17-1(1403.622mil,745mil) on Top Layer And Pad R20-2(1457.598mil,755mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC17_2 Between Pad TP12-TP(1345mil,660mil) on Top Layer And Pad C17-2(1356.378mil,745mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC17_2 Between Pad C17-2(1356.378mil,745mil) on Top Layer And Pad U9-1(1385mil,827.716mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +24 Between Pad C24-1(911.575mil,920mil) on Top Layer And Pad C19-2(930mil,1325mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +24 Between Pad C19-2(930mil,1325mil) on Top Layer And Pad SB7-2(931.5mil,1395mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC18_1 Between Pad R17-2(1315mil,953.701mil) on Top Layer And Pad C18-1(1430mil,1149.252mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC18_1 Between Pad C18-1(1430mil,1149.252mil) on Top Layer And Pad R21-1(1485mil,1157.402mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC18_2 Between Pad TP13-TP(1380mil,1110mil) on Top Layer And Pad C18-2(1430mil,1115mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C20-1(1520mil,630mil) on Top Layer And Pad C26-2(1585mil,1120mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net NetC20_2 Between Pad R20-1(1495mil,755mil) on Top Layer And Pad C20-2(1520mil,700mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetC2_1 Between Pad L1-2(4900mil,1895mil) on Top Layer And Pad C2-1(4902.48mil,1675mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetC2_1 Between Pad C2-1(4902.48mil,1675mil) on Top Layer And Pad U1-1(5245mil,1415mil) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C25-1(431.575mil,915mil) on Top Layer And Pad C22-2(490mil,920mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net +24 Between Pad C24-1(911.575mil,920mil) on Top Layer And Pad C23-1(1050mil,920mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net NetC2_1 Between Pad U1-1(5245mil,1415mil) on Multi-Layer And Pad C3-1(5499.291mil,1280mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net +24 Between Pad C3-2(5660.709mil,1280mil) on Bottom Layer And Pad U1-3(6045mil,1115mil) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net +24 Between Pad U5-7(2000mil,1742.283mil) on Top Layer And Pad C3-2(5660.709mil,1280mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Pad C3C-1(2837.874mil,3060mil) on Top Layer And Pad U2C-5(2862.716mil,3129.882mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Track (2739.685mil,2945.039mil)(2741.595mil,2943.13mil) on Top Layer And Pad C3C-1(2837.874mil,3060mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 5V Between Pad C5-1(4523.521mil,1700mil) on Top Layer And Pad C8-1(5073mil,2123mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 5V Between Pad J2-2(3547.598mil,2890.354mil) on Multi-Layer And Pad C5-1(4523.521mil,1700mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C21-1(1545mil,1195mil) on Top Layer And Pad C26-2(1585mil,1120mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C21-1(1545mil,1195mil) on Top Layer And Pad R27-2(1691.5mil,1190mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC21_2 Between Pad R21-2(1485mil,1120mil) on Top Layer And Pad C21-2(1545mil,1125mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC26_1 Between Pad R22-2(1528.701mil,1035mil) on Bottom Layer And Pad C26-1(1585mil,1050mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net NetC26_1 Between Pad U9-10(1585mil,1042.283mil) on Top Layer And Pad C26-1(1585mil,1050mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net NetC27_1 Between Pad R22-1(1491.299mil,1035mil) on Bottom Layer And Pad C27-1(1520mil,980mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net NetC27_2 Between Pad C27-2(1554.252mil,980mil) on Bottom Layer And Pad U9-9(1635mil,1042.283mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC28_1 Between Pad R27-1(1758.5mil,1190mil) on Top Layer And Pad C28-1(1760mil,1120mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC28_1 Between Pad C28-1(1760mil,1120mil) on Top Layer And Pad SB9-2(1830mil,1103.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC27_2 Between Pad U9-8(1685mil,1042.283mil) on Top Layer And Pad C28-2(1690mil,1120mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad D5-2(1395mil,3018.15mil) on Top Layer And Pad C3R-2(1580.827mil,2866.299mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C4-2(5905.583mil,1151mil) on Bottom Layer And Pad R2-2(6305mil,984.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V Between Pad C5-1(4523.521mil,1700mil) on Top Layer And Pad L2-1(5147.189mil,2143mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net 5V Between Pad U2-3(4520mil,1605mil) on Top Layer And Pad C5-1(4523.521mil,1700mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Pad C6-1(4645mil,1513.521mil) on Top Layer And Pad SB2-1(8350mil,66.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R29-2(4135mil,1768.5mil) on Top Layer And Pad C5-2(4436.479mil,1700mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C5-2(4436.479mil,1700mil) on Top Layer And Pad U2-1(4520mil,1423.898mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net 3v3 Between Pad U2-2(4520mil,1514.449mil) on Top Layer And Pad C6-1(4645mil,1513.521mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +5 Between Pad C7-1(4627mil,2218mil) on Top Layer And Pad D4-1(9650mil,65mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +5 Between Pad U3-6(4617mil,2339mil) on Multi-Layer And Pad C7-1(4627mil,2218mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Pad R5R-1(1813.504mil,2559.213mil) on Top Layer And Pad C7R-1(1849.921mil,2560.591mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net 5V Between Pad C8-1(5073mil,2123mil) on Top Layer And Pad L2-1(5149.378mil,2123mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C8-2(5073mil,2193mil) on Top Layer And Pad C9-2(5147mil,2198mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U1R-19(2103.366mil,2732.441mil) on Top Layer And Pad C8R-2(2142.638mil,2752.022mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C9R-2(2006.024mil,2909.606mil) on Bottom Layer And Via (2011.339mil,2815.118mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net +24 Between Pad TP1-TP(6170mil,1095mil) on Top Layer And Pad D3-1(9550mil,65mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetD3_2 Between Pad R1-1(9050mil,66.5mil) on Top Layer And Pad D3-2(9550mil,135mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetD4_2 Between Pad R3-1(9300mil,66.5mil) on Top Layer And Pad D4-2(9650mil,135mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 5V Between Pad Q1-3(1378mil,1626mil) on Top Layer And Pad D5-5(1395mil,2911.85mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-1(4520mil,1423.898mil) on Top Layer And Pad C6-2(4645mil,1426.479mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetD1_1 Between Pad R2-1(6305mil,1051.5mil) on Top Layer And Pad D1-1(6305mil,1113mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net -24 Between Pad SB1-2(6067mil,1344.819mil) on Bottom Layer And Pad D1-2(6305mil,1183mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetD2_1 Between Pad R4-1(5635mil,2303.5mil) on Top Layer And Pad D2-1(5635mil,2365mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net -5 Between Pad U3-4(4817mil,2339mil) on Multi-Layer And Pad D2-2(5635mil,2435mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net +24 Between Pad U1-3(5267mil,936mil) on Multi-Layer And Pad D3-1(6380mil,1183mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetD3_2 Between Pad R1-1(6380mil,1051.5mil) on Top Layer And Pad D3-2(6380mil,1113mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net +5 Between Pad U3-6(4617mil,2339mil) on Multi-Layer And Pad D4-1(5710mil,2435mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetD4_2 Between Pad R3-1(5710mil,2303.5mil) on Top Layer And Pad D4-2(5710mil,2365mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net USB_N Between Pad J3-2(1220.315mil,2975.591mil) on Top Layer And Pad D5-1(1432.402mil,3018.15mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net USB_N Between Pad D5-1(1432.402mil,3018.15mil) on Top Layer And Track (1485mil,2971.233mil)(1632.848mil,2971.233mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J3-6(1215.394mil,3072.047mil) on Top Layer And Pad D5-2(1395mil,3018.15mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V Between Pad Q1-3(1379mil,1861mil) on Top Layer And Pad D5-5(1395mil,2911.85mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net 5V Between Pad D5-5(1395mil,2911.85mil) on Top Layer And Via (2590.079mil,3173.386mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net NetD6_1 Between Pad D6-1(1285mil,1850mil) on Top Layer And Pad R25-2(1346.5mil,1850mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad D6-2(1285mil,1780mil) on Top Layer And Pad R26-2(1346.5mil,1773mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetD8_2 Between Pad D8-2(2300mil,1485mil) on Bottom Layer And Pad U14-32(2828.189mil,1080mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetD9_2 Between Pad D9-2(2355mil,1485mil) on Bottom Layer And Pad U14-34(2906.929mil,1080mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net HydrophoneIn Between Pad J1-3(1722.323mil,3716.063mil) on Multi-Layer And Pad J4-4(2427.677mil,3716.063mil) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net HydrophoneIn Between Pad J1-3(1722.323mil,3716.063mil) on Multi-Layer And Pad U1R-39(1912.913mil,2907.146mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net USB_P Between Pad J3-3(1220.315mil,2950mil) on Top Layer And Pad D5-6(1432.402mil,2911.85mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net USB_P Between Pad D5-6(1432.402mil,2911.85mil) on Top Layer And Track (1480mil,2953.359mil)(1632.848mil,2953.359mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3V3_BT Between Pad D7-1(4210mil,1770mil) on Top Layer And Pad SB3-1(4290mil,1768.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3V3_BT Between Pad U14-23(2721.89mil,1465.827mil) on Top Layer And Pad D7-1(4210mil,1770mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetD7_2 Between Pad R29-1(4135mil,1701.5mil) on Top Layer And Pad D7-2(4210mil,1700mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetDNP1_1 Between Pad U1R-35(1975.906mil,2907.146mil) on Top Layer And Pad DNP1-1(2037.701mil,3108mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetDNP1_2 Between Pad U1R-36(1960.158mil,2907.146mil) on Top Layer And Pad DNP1-2(2000.299mil,3108mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetDNP2_1 Between Pad DNP2-1(1826mil,3074mil) on Top Layer And Pad U1R-40(1897.165mil,2907.146mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetDNP2_2 Between Pad DNP2-2(1826mil,3036.598mil) on Top Layer And Pad U1R-41(1881.417mil,2907.146mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net V+ Between Pad J2-3(3547.598mil,2725mil) on Multi-Layer And Pad F1-1(4186.52mil,2039mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net TransducerOut Between Pad TP15-TP(1175mil,2600mil) on Top Layer And Pad J1-1(1722.323mil,3932.598mil) on Multi-Layer 
    Violation between Un-Routed Net Constraint: Net 5V Between Via (2590.079mil,3173.386mil) from Top Layer to Bottom Layer And Pad J2-2(3547.598mil,2890.354mil) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net CAN_N Between Pad SW1C-1(2958.189mil,3037.559mil) on Top Layer And Pad J2-5(3331.063mil,2890.354mil) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad J3-7(215.079mil,1943.543mil) on Top Layer And Pad J3-5(220mil,2014.409mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +5 Between Pad J4-1(2262.323mil,3932.598mil) on Multi-Layer And Pad U13-8(3680.283mil,3663mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +5 Between Pad U6-1(2260mil,902.598mil) on Top Layer And Pad J4-1(2262.323mil,3932.598mil) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net -5 Between Pad U6-2(2260mil,940mil) on Top Layer And Pad J4-3(2262.323mil,3716.063mil) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net HydrophoneIn Between Pad J4-4(2427.677mil,3716.063mil) on Multi-Layer And Pad TP5-TP(3260mil,3795mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad J5-5(3061.181mil,235.315mil) on Top Layer And Pad J5-7(3132.047mil,230.394mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net TempShtdwnState Between Pad R26-1(1413.5mil,1773mil) on Top Layer And Pad Q1-2(1415.5mil,1544mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 5V Between Pad R23-1(1265mil,1623.5mil) on Top Layer And Pad Q1-3(1378mil,1626mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetR8_1 Between Pad R11-1(3483mil,3745mil) on Top Layer And Pad R8-1(3536.315mil,3732mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetR8_1 Between Pad R11-1(3483mil,3745mil) on Top Layer And Pad TP4-TP(3503mil,3809mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetR8_1 Between Pad U13-1(3465.716mil,3663mil) on Top Layer And Pad R11-1(3483mil,3745mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J3-6(1215.394mil,3072.047mil) on Top Layer And Pad J3-5(1220.315mil,2898.819mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J3-7(1215.394mil,2827.953mil) on Top Layer And Pad J3-5(1220.315mil,2898.819mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J3-9(1115mil,3099.606mil) on Top Layer And Pad J3-6(1215.394mil,3072.047mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J3-8(1115mil,2800.394mil) on Top Layer And Pad J3-7(1215.394mil,2827.953mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BM83_USB_N Between Pad U14-36(2985.669mil,1080mil) on Top Layer And Pad J5-2(2996.409mil,236.315mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BM83_USB_P Between Pad J5-3(3022mil,236.315mil) on Top Layer And Pad U14-37(3025.039mil,1080mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J5-6(2899.953mil,231.394mil) on Top Layer And Pad J5-5(3073.181mil,236.315mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J5-5(3073.181mil,236.315mil) on Top Layer And Pad J5-7(3144.047mil,231.394mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J5-9(2872.394mil,131mil) on Top Layer And Pad J5-6(2899.953mil,231.394mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J5-7(3144.047mil,231.394mil) on Top Layer And Pad J5-8(3171.606mil,131mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U14-51(3123.465mil,1178.425mil) on Top Layer And Pad J5-7(3144.047mil,231.394mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V Between Pad R23-1(1266mil,1858.5mil) on Top Layer And Pad Q1-3(1379mil,1861mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R2-2(6305mil,984.5mil) on Top Layer And Pad R1-2(6380mil,984.5mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetR12_1 Between Pad R12-1(1988.5mil,1450mil) on Top Layer And Pad U5-2(2000mil,1527.716mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R27-2(1691.5mil,1190mil) on Top Layer And Pad R12-2(1921.5mil,1450mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetR12_1 Between Pad U5-2(2000mil,1527.716mil) on Top Layer And Pad R13-1(2175.63mil,1599.134mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R16-1(700mil,1568.5mil) on Bottom Layer And Pad R14-2(760mil,1573.5mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net AmpedSignal Between Pad R13-2(2215mil,1727.087mil) on Top Layer And Pad TP11-TP(2215mil,1790mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net AmpedSignal Between Pad U5-6(2050mil,1742.283mil) on Top Layer And Pad R13-2(2215mil,1727.087mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR14_1 Between Pad R14-1(818.5mil,1647mil) on Bottom Layer And Pad R15-2(818.5mil,1723mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net TransducerOut Between Pad R15-1(885.5mil,1723mil) on Bottom Layer And Pad U8-6(961mil,1773.268mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR14_1 Between Pad U8-2(761mil,1773.268mil) on Top Layer And Pad R15-2(818.5mil,1723mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net AmpedSignal Between Pad U8-1(711mil,1773.268mil) on Top Layer And Pad R16-2(818.5mil,1571mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net NetC17_2 Between Pad R17-1(1315mil,916.299mil) on Top Layer And Pad U9-1(1385mil,827.716mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC27_1 Between Pad R18-1(1438.701mil,1035mil) on Bottom Layer And Pad R22-1(1491.299mil,1035mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net NetC18_2 Between Pad R18-2(1401.299mil,1035mil) on Bottom Layer And Pad U9-13(1435mil,1042.283mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC18_2 Between Pad U9-14(1385mil,1042.283mil) on Top Layer And Pad R18-2(1401.299mil,1035mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net NetC17_1 Between Pad R20-2(1457.598mil,755mil) on Top Layer And Pad R19-1(1460mil,703.701mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Pad R1C-1(2471.968mil,3055.669mil) on Top Layer And Pad R4C-1(2471.968mil,3115.315mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Pad R1C-1(2471.968mil,3055.669mil) on Top Layer And Pad R4R-1(2615.669mil,3031.653mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Rp2040Sig Between Pad TP14-TP(1460mil,595mil) on Top Layer And Pad R19-2(1460mil,666.299mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Rp2040Sig Between Pad R19-2(1460mil,666.299mil) on Top Layer And Pad U1R-9(1991.654mil,2636.476mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC20_2 Between Pad U9-3(1485mil,827.716mil) on Top Layer And Pad R20-1(1495mil,755mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net TempShtdwnState Between Pad R26-1(1413.5mil,1773mil) on Top Layer And Pad R25-1(1413.5mil,1850mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net TempShtdwnState Between Pad R25-1(1413.5mil,1850mil) on Top Layer And Pad TP18-TP(1510mil,2095mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net HydrophoneInFiltered Between Pad R28-1(3608mil,3788mil) on Top Layer And Pad U13-7(3680.283mil,3613mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetR8_1 Between Pad TP4-TP(3503mil,3809mil) on Top Layer And Pad R28-2(3570.598mil,3788mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetR30_2 Between Pad R30-2(2825mil,901.5mil) on Top Layer And Pad R34-2(3050mil,901.5mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetR30_2 Between Pad TP21-TP(2755mil,900mil) on Top Layer And Pad R30-2(2825mil,901.5mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetR30_2 Between Pad R34-2(3050mil,901.5mil) on Top Layer And Pad R33-2(3137.913mil,935mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Track (2298.149mil,3192.874mil)(2374.035mil,3268.76mil) on Top Layer And Pad R4C-1(2471.968mil,3115.315mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Pad R4R-1(2615.669mil,3031.653mil) on Top Layer And Track (2739.685mil,2945.039mil)(2741.595mil,2943.13mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net HydrophoneInFiltered Between Pad U13-7(3680.283mil,3613mil) on Top Layer And Pad R6-1(3762mil,3623.5mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +5 Between Pad R7-1(3825mil,3652.685mil) on Top Layer And Pad U3-6(4617mil,2339mil) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net NetSB1_1 Between Pad U1-6(5245mil,1915mil) on Multi-Layer And Pad SB1-1(5523.819mil,1905mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net BTOut Between Pad TP22-TP(2660mil,815mil) on Top Layer And Pad SB11-2(3191.5mil,810mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC21_2 Between Pad U9-12(1485mil,1042.283mil) on Top Layer And Pad R21-2(1485mil,1120mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR30_1 Between Pad R31-1(3398.5mil,1750mil) on Top Layer And Pad R30-1(3398.5mil,1825mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR30_2 Between Pad R34-2(3263.5mil,1825mil) on Top Layer And Pad R30-2(3331.5mil,1825mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR30_1 Between Pad U14-6(3340mil,1654.803mil) on Top Layer And Pad R31-1(3398.5mil,1750mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR31_2 Between Pad R32-2(3263.5mil,1750mil) on Top Layer And Pad R31-2(3331.5mil,1750mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR31_2 Between Pad U14-7(3300.63mil,1654.803mil) on Top Layer And Pad R31-2(3331.5mil,1750mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R4-2(5635mil,2236.5mil) on Top Layer And Pad R3-2(5710mil,2236.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR32_1 Between Pad R32-1(3196.5mil,1750mil) on Top Layer And Pad R34-1(3196.5mil,1825mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR32_1 Between Pad R32-1(3196.5mil,1750mil) on Top Layer And Pad U14-8(3261.26mil,1654.803mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR33_1 Between Pad R35-1(2915mil,1813.5mil) on Top Layer And Pad R33-1(2989.134mil,1839.37mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR30_2 Between Pad R33-2(3117.087mil,1800mil) on Top Layer And Pad R34-2(3263.5mil,1825mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR30_2 Between Pad TP21-TP(3195mil,1895mil) on Top Layer And Pad R34-2(3263.5mil,1825mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR33_1 Between Pad SB11-1(2843.5mil,1825mil) on Top Layer And Pad R35-1(2915mil,1813.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad SW1R-B2(2900.118mil,2513.937mil) on Top Layer And Pad R35-2(2915mil,1746.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R35-2(2915mil,1746.5mil) on Top Layer And Pad U14-16(2946.299mil,1654.803mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Track (5142mil,2213mil)(5147mil,2218mil) on Top Layer And Pad R4-2(5635mil,2236.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR5_1 Between Pad SB2-2(1855mil,2503.5mil) on Top Layer And Pad R5-1(1930mil,2503.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR5_1 Between Pad U1R-3(1897.165mil,2636.476mil) on Top Layer And Pad R5-1(1930mil,2503.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (1929.764mil,2384.213mil) from Top Layer to Bottom Layer And Pad R5-2(1930mil,2436.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BtP0_0 Between Pad TP23-TP(2465mil,1650mil) on Top Layer And Pad SB10-1(2546.5mil,1665mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetSB10_2 Between Pad SB10-2(2613.5mil,1665mil) on Top Layer And Pad U14-49(3497.48mil,1080mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BTOut Between Pad TP22-TP(2595mil,1830mil) on Top Layer And Pad SB11-2(2776.5mil,1825mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetSB12_1 Between Pad SB12-1(2623.5mil,1165mil) on Top Layer And Pad U14-30(2721.89mil,1190.236mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BtRx Between Pad TP27-TP(2480mil,1165mil) on Top Layer And Pad SB12-2(2556.5mil,1165mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetSB13_1 Between Pad SB13-1(2623.5mil,1340mil) on Top Layer And Pad U14-26(2721.89mil,1347.717mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net BtMFB Between Pad U1R-14(2070.394mil,2636.476mil) on Top Layer And Pad SB13-2(2556.5mil,1340mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetSB14_1 Between Pad SB14-1(2623.5mil,1240mil) on Top Layer And Pad U14-29(2721.89mil,1229.606mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BtTx Between Pad TP28-TP(2480mil,1235mil) on Top Layer And Pad SB14-2(2556.5mil,1240mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net 3v3 Between Pad SB3-2(4290mil,1701.5mil) on Top Layer And Pad U2-4(4291.654mil,1514.449mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Track (2736.861mil,2859.341mil)(2736.861mil,2887.098mil) on Top Layer And Pad SB3-2(4290mil,1701.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3v3 Between Track (2401.102mil,2500.014mil)(2401.102mil,2502.14mil) on Top Layer And Pad SB3-2(4290mil,1701.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net AudioSig Between Pad U6-6(2170mil,902.598mil) on Top Layer And Pad SB4-1(2258mil,835mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net NetSB4_2 Between Pad SB4-2(2325mil,835mil) on Bottom Layer And Pad U7-6(2435mil,902.598mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net NetSB7_1 Between Pad SB7-1(998.5mil,1395mil) on Top Layer And Pad SB8-1(1011.5mil,1320mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetSB7_1 Between Pad SB7-1(998.5mil,1395mil) on Top Layer And Pad U8-7(1010mil,1538.268mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +24 Between Pad U8-5(910mil,1538.268mil) on Top Layer And Pad SB7-2(931.5mil,1395mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net AudioSig Between Pad SB5-1(2085mil,886.5mil) on Top Layer And Pad TP8-TP(2085mil,1020mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net AudioSig Between Pad SB5-1(2085mil,886.5mil) on Top Layer And Pad U6-6(2170mil,902.598mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LPFOut Between Pad SB9-1(1830mil,1036.5mil) on Top Layer And Pad SB5-2(2085mil,953.5mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LPFOut Between Pad SB5-2(2085mil,953.5mil) on Top Layer And Pad U6-5(2170mil,940mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetSB6_1 Between Pad SB6-1(785mil,1650mil) on Top Layer And Pad U8-3(811mil,1773.268mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetSB7_1 Between Pad SB7-1(988mil,1651mil) on Top Layer And Pad SB8-1(1008.5mil,1564mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetSB7_1 Between Pad SB7-1(988mil,1651mil) on Top Layer And Pad U8-7(1011mil,1773.268mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetSB8_2 Between Pad SB8-2(1075.5mil,1564mil) on Top Layer And Pad TP16-TP(1076mil,1625mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetSB8_2 Between Pad SB8-2(1075.5mil,1564mil) on Top Layer And Pad U12-1(1153.5mil,1559mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC28_1 Between Pad SB9-2(1830mil,1103.5mil) on Top Layer And Pad TP19-TP(1835mil,1175mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net AudioSig Between Pad TP10-TP(2050mil,1455mil) on Top Layer And Pad TP8-TP(2085mil,1020mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net AudioSig Between Pad TP10-TP(2050mil,1455mil) on Top Layer And Pad U5-3(2050mil,1527.716mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC18_2 Between Pad TP13-TP(1380mil,1110mil) on Top Layer And Pad U9-14(1385mil,1042.283mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net TransducerOut Between Pad U11-2(941mil,2270mil) on Bottom Layer And Pad TP15-TP(1175mil,2600mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC27_2 Between Pad U9-8(1685mil,1042.283mil) on Top Layer And Pad TP17-TP(1755mil,1045mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net TempShtdwnState Between Pad TP18-TP(1510mil,2095mil) on Top Layer And Pad U1R-11(2023.15mil,2636.476mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net +24 Between Pad U1-3(6045mil,1115mil) on Multi-Layer And Pad TP1-TP(6170mil,1095mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net BTOut Between Pad U7-5(2435mil,940mil) on Bottom Layer And Pad TP22-TP(2660mil,815mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetTP25_TP Between Pad U14-20(2788.819mil,1654.803mil) on Top Layer And Pad TP25-TP(2790mil,1765mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net HydrophoneInFiltered Between Pad TP29-1(3570mil,3412mil) on Multi-Layer And Pad U13-7(3680.283mil,3613mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net HydrophoneInFiltered Between Pad U1R-38(1928.661mil,2907.146mil) on Top Layer And Pad TP29-1(3570mil,3412mil) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net +24 Between Pad U8-5(910mil,1538.268mil) on Top Layer And Pad U10-2(990mil,1791mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net -5 Between Pad U13-4(3465.716mil,3513mil) on Top Layer And Pad U3-4(4817mil,2339mil) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (2011.339mil,2728.504mil) from Top Layer to Bottom Layer And Pad U1R-19(2103.366mil,2732.441mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Track (1819.409mil,2874.173mil)(1832.697mil,2874.173mil) on Top Layer And Pad U1R-48(1832.697mil,2795.433mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net TempShtdwnState Between Track (1412mil,2089mil)(1414.5mil,2086.5mil) on Top Layer And Pad TP18-TP(1510mil,2095mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net +24 Between Pad TP1-TP(5247mil,811mil) on Top Layer And Pad U1-3(5267mil,936mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3V3_BT Between Pad TP20-TP(2605mil,1465mil) on Top Layer And Pad U14-23(2721.89mil,1465.827mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BTOut Between Pad U7-5(2435mil,940mil) on Bottom Layer And Pad TP22-TP(2595mil,1830mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BtP0_0 Between Pad U1R-37(1944.409mil,2907.146mil) on Top Layer And Pad TP23-TP(2465mil,1650mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetTP24_TP Between Pad TP24-TP(3339mil,987mil) on Top Layer And Pad U14-45(3340mil,1080mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetTP25_TP Between Pad U14-20(2788.819mil,1654.803mil) on Top Layer And Pad TP25-TP(2790mil,1755mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetTP26_TP Between Pad TP26-TP(2600mil,1550mil) on Top Layer And Pad U14-21(2721.89mil,1544.567mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BtRx Between Pad U1R-12(2038.898mil,2636.476mil) on Top Layer And Pad TP27-TP(2480mil,1165mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BtTx Between Pad U1R-13(2054.646mil,2636.476mil) on Top Layer And Pad TP28-TP(2480mil,1235mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad TP2-TP(5637mil,791mil) on Top Layer And Pad U1-4(5667mil,936mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net -24 Between Track (6067mil,934mil)(6067mil,936mil) on Bottom Layer And Pad TP3-TP(6112mil,816mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetTP7_TP Between Pad U4-4(2262.244mil,747.598mil) on Top Layer And Pad TP7-TP(2325mil,750mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetTP7_TP Between Pad TP7-TP(2325mil,750mil) on Top Layer And Pad U7-3(2345mil,977.402mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net OutputSelect Between Pad TP9-TP(2030mil,705mil) on Top Layer And Pad U4-2(2167.756mil,785mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net TransducerOut Between Pad U10-1(941mil,1881mil) on Bottom Layer And Pad U11-2(941mil,2270mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net TransducerOut Between Pad U10-1(941mil,1881mil) on Bottom Layer And Pad U8-6(961mil,1773.268mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net -24 Between Track (852mil,1568mil)(852mil,1650mil) on Top Layer And Pad U12-2(1228.5mil,1559mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U14-16(2946.299mil,1654.803mil) on Top Layer And Pad U14-51(3123.465mil,1178.425mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U14-51(3123.465mil,1178.425mil) on Top Layer And Pad U14-50(3536.85mil,1080mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U14-52(3521.102mil,1497.323mil) on Top Layer And Pad U14-50(3536.85mil,1080mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net OutputSelect Between Pad U1R-5(1928.661mil,2636.476mil) on Top Layer And Pad U6-3(2260mil,977.402mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net 3v3 Between Pad U2-4(4291.654mil,1514.449mil) on Top Layer And Pad U2-2(4520mil,1514.449mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net OutputSelect Between Pad U4-2(2167.756mil,785mil) on Top Layer And Pad U6-3(2260mil,977.402mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U4-3(2167.756mil,747.598mil) on Top Layer And Pad U6-4(2170mil,977.402mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net +5 Between Pad U6-1(2260mil,902.598mil) on Top Layer And Pad U4-5(2262.244mil,822.402mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net +5 Between Pad U9-4(1535mil,827.716mil) on Top Layer And Pad U4-5(2262.244mil,822.402mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net AmpedSignal Between Pad U8-1(711mil,1773.268mil) on Top Layer And Pad U5-6(2050mil,1742.283mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net +5 Between Pad U6-1(2260mil,902.598mil) on Top Layer And Pad U7-1(2345mil,902.598mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net -5 Between Pad U6-2(2260mil,940mil) on Top Layer And Pad U7-2(2345mil,940mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net -5 Between Pad U9-11(1535mil,1042.283mil) on Top Layer And Pad U6-2(2260mil,940mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-4(2170mil,977.402mil) on Top Layer And Pad U7-4(2435mil,977.402mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net +5 Between Pad U7-1(2345mil,902.598mil) on Bottom Layer And Track (3697.558mil,832mil)(4300mil,832mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net -5 Between Pad U7-2(2345mil,940mil) on Bottom Layer And Track (3686.153mil,912mil)(4278mil,912mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC17_2 Between Pad U9-1(1385mil,827.716mil) on Top Layer And Pad U9-2(1435mil,827.716mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetU9_6 Between Pad U9-6(1635mil,827.716mil) on Top Layer And Pad U9-7(1685mil,827.716mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (2212.126mil,2716.693mil) from Top Layer to Bottom Layer And Track (2291.732mil,2693.071mil)(2291.732mil,2698.976mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Via (2109.764mil,2559.213mil) from Top Layer to Bottom Layer And Track (2346.28mil,2502.421mil)(2398.695mil,2502.421mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Via (1739.685mil,3008.032mil) from Top Layer to Bottom Layer And Via (1830mil,3190mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Via (1787.913mil,2779.685mil) from Top Layer to Bottom Layer And Via (1849.921mil,2598.583mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Via (2007.402mil,3015.905mil) from Top Layer to Bottom Layer And Via (2070mil,3190mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net 3v3 Between Via (2038.898mil,2866.299mil) from Top Layer to Bottom Layer And Via (2062.52mil,2763.937mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (2440.472mil,2536.968mil) from Top Layer to Bottom Layer And Via (2500.512mil,2551.339mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (2471.968mil,3202.126mil) from Top Layer to Bottom Layer And Via (2597.953mil,3228.504mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (2479.843mil,2732.441mil) from Top Layer to Bottom Layer And Via (2500.512mil,2551.339mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (2500.512mil,2551.339mil) from Top Layer to Bottom Layer And Via (2663.898mil,2551.339mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (2663.898mil,2551.339mil) from Top Layer to Bottom Layer And Via (2736.732mil,2551.339mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (2708.275mil,2669.126mil) from Top Layer to Bottom Layer And Via (2736.732mil,2551.339mil) from Top Layer to Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (2736.732mil,2551.339mil) from Top Layer to Bottom Layer And Via (2900.118mil,2551.339mil) from Top Layer to Bottom Layer 
-Rule Violations :121
+   Violation between Un-Routed Net Constraint: Net NetC27_2 Between Pad U9-9(1635mil,1042.283mil) on Top Layer And Pad U9-8(1685mil,1042.283mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Track (2786.929mil,3094.646mil)(2810.748mil,3070.827mil) on Bottom Layer Dead Copper - Net Not Assigned.
+   Violation between Un-Routed Net Constraint: Track (2810.748mil,3070.827mil)(2860.393mil,3070.827mil) on Bottom Layer Dead Copper - Net Not Assigned.
+   Violation between Un-Routed Net Constraint: Track (2860.393mil,3070.827mil)(2887.327mil,3043.893mil) on Bottom Layer Dead Copper - Net Not Assigned.
+   Violation between Un-Routed Net Constraint: Track (2860mil,2720.563mil)(2887.327mil,2747.889mil) on Bottom Layer Dead Copper - Net Not Assigned.
+   Violation between Un-Routed Net Constraint: Track (2860mil,2720mil)(2860mil,2720.563mil) on Bottom Layer Dead Copper - Net Not Assigned.
+   Violation between Un-Routed Net Constraint: Track (2887.327mil,2747.889mil)(2887.327mil,3043.893mil) on Bottom Layer Dead Copper - Net Not Assigned.
+   Violation between Un-Routed Net Constraint: Via (2786.929mil,3094.646mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
+   Violation between Un-Routed Net Constraint: Via (2860mil,2720mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
+Rule Violations :184
 
 Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
 Rule Violations :0
 
-Processing Rule : Width Constraint (Min=10mil) (Max=10mil) (Preferred=10mil) (All)
-   Violation between Width Constraint: Track (1546.575mil,2492.283mil)(1546.575mil,2513.937mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1546.575mil,2492.283mil)(1589.939mil,2448.919mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1546.575mil,2716.693mil)(1546.575mil,2789.47mil) on Top Layer Actual Width = 9.843mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1546.575mil,2716.693mil)(1702.185mil,2872.303mil) on Bottom Layer Actual Width = 45.276mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1546.575mil,2789.47mil)(1546.575mil,2866.299mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1580.827mil,2866.299mil)(1605.827mil,2866.299mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1589.939mil,2448.919mil)(1712.882mil,2448.919mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1596.575mil,2492.283mil)(1596.575mil,2513.937mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1596.575mil,2492.283mil)(1624.134mil,2464.724mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1596.575mil,2793.465mil)(1596.575mil,2815.118mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1596.575mil,2815.118mil)(1635.945mil,2854.488mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1605.827mil,2866.299mil)(1613.701mil,2874.173mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1624.134mil,2464.724mil)(1636.733mil,2464.724mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1635.945mil,2854.488mil)(1712.882mil,2854.488mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1636.733mil,2464.724mil)(1636.79mil,2464.667mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1636.79mil,2464.667mil)(1706.359mil,2464.667mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1646.575mil,2513.937mil)(1646.575mil,2592.087mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1646.575mil,2592.087mil)(1755.433mil,2700.945mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1646.575mil,2793.465mil)(1646.575mil,2815.118mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1646.575mil,2815.118mil)(1670.197mil,2838.74mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1670.197mil,2838.74mil)(1706.359mil,2838.74mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1696.575mil,2509.943mil)(1696.575mil,2565.216mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1696.575mil,2775.551mil)(1696.575mil,2793.465mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1696.575mil,2775.551mil)(1755.433mil,2716.693mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1702.185mil,2872.303mil)(1739.685mil,2909.803mil) on Bottom Layer Actual Width = 45.276mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1702.185mil,2872.303mil)(1741.063mil,2833.425mil) on Bottom Layer Actual Width = 23.622mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1706.359mil,2464.667mil)(1731.811mil,2490.119mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1706.359mil,2838.74mil)(1731.811mil,2813.289mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1712.882mil,2448.919mil)(1776.102mil,2512.139mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1712.882mil,2854.488mil)(1748.051mil,2819.32mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1731.811mil,2490.119mil)(1731.811mil,2604.121mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1731.811mil,2604.121mil)(1812.887mil,2685.197mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1731.811mil,2770.63mil)(1731.811mil,2813.289mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1731.811mil,2770.63mil)(1770mil,2732.441mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1739.685mil,2909.803mil)(1739.685mil,3008.032mil) on Bottom Layer Actual Width = 45.276mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1741.063mil,2779.685mil)(1741.063mil,2833.425mil) on Bottom Layer Actual Width = 23.622mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1741.063mil,2779.685mil)(1787.913mil,2779.685mil) on Bottom Layer Actual Width = 23.622mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1748.051mil,2783.357mil)(1748.051mil,2819.32mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1748.051mil,2783.357mil)(1783.219mil,2748.189mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1755.433mil,2700.945mil)(1832.697mil,2700.945mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1755.433mil,2716.693mil)(1832.697mil,2716.693mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1770mil,2732.441mil)(1832.697mil,2732.441mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1776.102mil,2512.139mil)(1776.102mil,2559.213mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1776.102mil,2559.213mil)(1776.102mil,2626.142mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1776.102mil,2626.142mil)(1819.409mil,2669.449mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1779.055mil,2880.669mil)(1779.842mil,2880.669mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1779.055mil,2914.921mil)(1779.055mil,2952.67mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1779.055mil,2952.67mil)(1783.976mil,2957.591mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1779.842mil,2880.669mil)(1786.929mil,2873.583mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1779.842mil,2880.669mil)(1812.913mil,2880.669mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1783.219mil,2748.189mil)(1832.697mil,2748.189mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1783.976mil,2957.591mil)(1783.976mil,2960.787mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1783.976mil,2960.787mil)(1799.95mil,2976.761mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1786.929mil,2872.795mil)(1786.929mil,2873.583mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1786.929mil,2872.795mil)(1801.299mil,2858.425mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1787.913mil,2779.685mil)(1803.661mil,2795.433mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1787.913mil,2779.685mil)(1832.697mil,2779.685mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1799.95mil,2976.761mil)(1824.695mil,2976.761mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1801.299mil,2858.425mil)(1832.697mil,2858.425mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1803.661mil,2795.433mil)(1832.697mil,2795.433mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1812.887mil,2685.197mil)(1832.697mil,2685.197mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1812.913mil,2880.669mil)(1819.409mil,2874.173mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1819.409mil,2874.173mil)(1832.697mil,2874.173mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1824.695mil,2976.761mil)(1824.921mil,2976.535mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1830mil,3190mil)(2070mil,3190mil) on Bottom Layer Actual Width = 45.276mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1832.697mil,2669.449mil)(1852.507mil,2669.449mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1832.697mil,2763.937mil)(1881.417mil,2763.937mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1832.697mil,2842.677mil)(1881.417mil,2842.677mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1832.697mil,2858.425mil)(1832.697mil,2874.173mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1835.551mil,2842.677mil)(1881.417mil,2842.677mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1845.984mil,2874.173mil)(1865.669mil,2893.858mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1849.921mil,2560.591mil)(1849.921mil,2598.583mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1849.921mil,2598.583mil)(1852.81mil,2598.583mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1852.507mil,2669.449mil)(1874.16mil,2691.102mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1852.81mil,2598.583mil)(1865.669mil,2611.443mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1859.173mil,2925.046mil)(1859.173mil,2976.535mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1859.173mil,2925.046mil)(1863.786mil,2920.433mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1863.786mil,2920.433mil)(1865.669mil,2920.433mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1865.669mil,2611.443mil)(1865.669mil,2636.476mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1865.669mil,2893.858mil)(1865.669mil,2907.146mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1865.669mil,2907.146mil)(1865.669mil,2920.433mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1874.16mil,2691.102mil)(2043.473mil,2691.102mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1881.417mil,2718.071mil)(1881.417mil,2763.937mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1881.417mil,2763.937mil)(1881.417mil,2842.677mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1881.417mil,2763.937mil)(2019.317mil,2763.937mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1991.653mil,2909.606mil)(1991.653mil,2955.206mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (1991.653mil,2955.206mil)(2154.715mil,3118.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2007.402mil,2544.843mil)(2007.402mil,2590.709mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2007.402mil,2590.709mil)(2007.402mil,2636.476mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2007.402mil,2590.709mil)(2078.268mil,2590.709mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2007.402mil,2636.476mil)(2007.402mil,2656.287mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2007.402mil,2656.287mil)(2016.627mil,2665.512mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2007.402mil,2887.335mil)(2007.402mil,2907.146mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2007.402mil,2887.335mil)(2024.671mil,2870.066mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2007.402mil,3015.905mil)(2040.276mil,2983.032mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2011.339mil,2728.504mil)(2015.276mil,2732.441mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2016.627mil,2665.512mil)(2032.873mil,2665.512mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2019.317mil,2763.937mil)(2054.646mil,2799.266mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2023.15mil,2907.146mil)(2023.15mil,2940.002mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2023.15mil,2940.002mil)(2101.415mil,3018.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2024.671mil,2870.066mil)(2035.131mil,2870.066mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2032.873mil,2665.511mil)(2058.582mil,2665.511mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2032.873mil,2665.512mil)(2032.873mil,2665.511mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2035.131mil,2870.066mil)(2038.898mil,2866.299mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2038.898mil,2866.299mil)(2046.772mil,2874.173mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2038.898mil,2907.146mil)(2038.898mil,2933.479mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2038.898mil,2933.479mil)(2097.308mil,2991.89mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2039.587mil,2874.173mil)(2039.587mil,2908.917mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2039.587mil,2908.917mil)(2040.276mil,2909.606mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2040.276mil,2909.606mil)(2040.276mil,2983.032mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2043.473mil,2691.102mil)(2044.149mil,2691.102mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2044.149mil,2691.102mil)(2057.928mil,2677.323mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2046.772mil,2874.173mil)(2089.265mil,2874.173mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2054.646mil,2799.266mil)(2096.47mil,2799.266mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2054.646mil,2803.307mil)(2059.972mil,2803.307mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2054.646mil,2907.146mil)(2054.646mil,2926.956mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2054.646mil,2926.956mil)(2072.335mil,2944.646mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2057.928mil,2677.323mil)(2204.252mil,2677.323mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2058.582mil,2665.511mil)(2069.064mil,2675.993mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2059.972mil,2803.307mil)(2067.847mil,2795.433mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2062.52mil,2758.61mil)(2062.52mil,2763.937mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2062.52mil,2758.61mil)(2069.064mil,2752.066mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2062.52mil,2763.937mil)(2067.847mil,2763.937mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2062.52mil,2763.937mil)(2078.268mil,2779.685mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2067.847mil,2763.937mil)(2079.762mil,2752.022mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2067.847mil,2795.433mil)(2103.366mil,2795.433mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2069.064mil,2675.993mil)(2069.064mil,2752.066mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2070.394mil,2907.146mil)(2070.394mil,2920.433mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2070.394mil,2920.433mil)(2078.858mil,2928.898mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2070mil,3190mil)(2072.874mil,3192.874mil) on Top Layer Actual Width = 9.843mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2072.335mil,2944.646mil)(2233.901mil,2944.646mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2072.874mil,3192.874mil)(2298.149mil,3192.874mil) on Top Layer Actual Width = 9.843mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2078.268mil,2590.709mil)(2109.764mil,2559.213mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2078.268mil,2779.685mil)(2103.366mil,2779.685mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2078.858mil,2928.898mil)(2240.424mil,2928.898mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2079.762mil,2752.022mil)(2108.386mil,2752.022mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2089.265mil,2874.173mil)(2089.659mil,2873.78mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2089.659mil,2873.78mil)(2125.118mil,2873.78mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2096.47mil,2799.266mil)(2100.512mil,2803.307mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2097.308mil,2991.89mil)(2201.427mil,2991.89mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2100.512mil,2803.307mil)(2101.299mil,2803.307mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2101.299mil,2803.307mil)(2108.386mil,2810.394mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2101.415mil,3018.268mil)(2175.709mil,3018.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2101.89mil,2874.173mil)(2101.89mil,2903.307mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2101.89mil,2874.173mil)(2103.366mil,2874.173mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2101.89mil,2903.307mil)(2101.89mil,3026.959mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2101.89mil,3026.959mil)(2118.838mil,3043.908mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2103.366mil,2685.197mil)(2123.177mil,2685.197mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2103.366mil,2700.945mil)(2129.699mil,2700.945mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2103.366mil,2716.693mil)(2136.222mil,2716.693mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2103.366mil,2732.441mil)(2196.378mil,2732.441mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2103.366mil,2748.189mil)(2220mil,2748.189mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2103.366mil,2763.937mil)(2164.805mil,2763.937mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2103.366mil,2811.181mil)(2263.927mil,2811.181mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2103.366mil,2826.929mil)(2257.404mil,2826.929mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2103.366mil,2842.677mil)(2250.881mil,2842.677mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2103.366mil,2858.425mil)(2244.358mil,2858.425mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2108.386mil,2810.394mil)(2108.386mil,2811.181mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2118.838mil,3043.908mil)(2118.838mil,3046.201mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2118.838mil,3046.201mil)(2120.394mil,3044.646mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2120.394mil,3044.646mil)(2217.244mil,3044.646mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2123.177mil,2685.197mil)(2139.291mil,2669.082mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2125.118mil,2873.78mil)(2149.134mil,2897.795mil) on Bottom Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2129.699mil,2700.945mil)(2155.039mil,2675.605mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2135.354mil,3241.89mil)(2135.354mil,3278.052mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2135.354mil,3241.89mil)(2158.976mil,3218.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2135.354mil,3278.052mil)(2165.137mil,3307.835mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2136.222mil,2716.693mil)(2177.677mil,2675.238mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2139.291mil,2514.921mil)(2139.291mil,2669.082mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2139.291mil,2514.921mil)(2177.677mil,2476.535mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2154.715mil,3118.268mil)(2175.709mil,3118.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2155.039mil,2578.927mil)(2155.039mil,2675.605mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2155.039mil,2578.927mil)(2164.896mil,2569.07mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2158.976mil,3218.268mil)(2175.709mil,3218.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2164.805mil,2763.937mil)(2176.616mil,2775.748mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2164.896mil,2569.07mil)(2167.82mil,2569.07mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2165.137mil,3307.835mil)(2670.336mil,3307.835mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2167.82mil,2569.07mil)(2177.677mil,2559.213mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2175.709mil,2968.268mil)(2218.548mil,2968.268mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2175.709mil,3268.268mil)(2340.137mil,3268.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2176.616mil,2775.748mil)(2176.616mil,2779.685mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2177.677mil,2472.598mil)(2177.677mil,2476.535mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2177.677mil,2535.591mil)(2177.677mil,2559.213mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2177.677mil,2598.583mil)(2177.677mil,2675.238mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2196.378mil,2732.441mil)(2212.126mil,2716.693mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2201.427mil,2991.89mil)(2377.805mil,3168.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2204.252mil,2677.323mil)(2231.378mil,2650.197mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2214.017mil,2779.685mil)(2285.118mil,2779.685mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2215.079mil,2472.598mil)(2248.543mil,2472.598mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2215.079mil,2535.591mil)(2217.047mil,2537.559mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2215.079mil,2594.646mil)(2215.079mil,2598.583mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2215.079mil,2594.646mil)(2243.622mil,2566.102mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2217.047mil,2537.559mil)(2282.992mil,2537.559mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2217.244mil,3044.646mil)(2306.354mil,3133.755mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2218.548mil,2968.268mil)(2243.093mil,2992.812mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2220mil,2748.189mil)(2251.496mil,2716.693mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2231.378mil,2631.785mil)(2231.378mil,2650.197mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2231.378mil,2631.785mil)(2264.581mil,2598.583mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2233.901mil,2944.646mil)(2275.118mil,2985.863mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2240.424mil,2928.898mil)(2292.657mil,2981.131mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2243.622mil,2566.102mil)(2312.52mil,2566.102mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2244.358mil,2858.425mil)(2275.854mil,2889.921mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2248.543mil,2472.598mil)(2278.071mil,2502.126mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2250.881mil,2842.677mil)(2282.377mil,2874.173mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2251.496mil,2667.391mil)(2251.496mil,2716.693mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2251.496mil,2667.391mil)(2265.186mil,2653.701mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2257.404mil,2826.929mil)(2287.329mil,2856.854mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2263.927mil,2811.181mil)(2293.852mil,2841.106mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2264.581mil,2598.583mil)(2311.535mil,2598.583mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2265.186mil,2653.701mil)(2328.268mil,2653.701mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2275.118mil,2985.863mil)(2275.118mil,3019.843mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2275.118mil,3019.843mil)(2373.543mil,3118.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2275.854mil,2889.921mil)(2410.269mil,2889.921mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2278.071mil,2502.126mil)(2282.992mil,2502.126mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2282.377mil,2874.173mil)(2437.293mil,2874.173mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2285.118mil,2779.685mil)(2291.732mil,2773.071mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2287.329mil,2856.854mil)(2442.722mil,2856.854mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2291.732mil,2693.071mil)(2291.732mil,2698.976mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2291.732mil,2698.976mil)(2325.26mil,2732.504mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2291.732mil,2773.071mil)(2291.732mil,2778.976mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2291.732mil,2778.976mil)(2325.26mil,2812.504mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2292.657mil,2981.131mil)(2292.657mil,2990.895mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2292.657mil,2990.895mil)(2370.03mil,3068.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2293.852mil,2841.106mil)(2647.752mil,2841.106mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2298.149mil,3192.874mil)(2374.035mil,3268.76mil) on Top Layer Actual Width = 9.843mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2306.354mil,3133.755mil)(2306.354mil,3151.078mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2306.354mil,3151.078mil)(2373.543mil,3218.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2312.52mil,2566.102mil)(2341.063mil,2537.559mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2325.26mil,2732.504mil)(2417.378mil,2732.504mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2325.26mil,2812.504mil)(2431.866mil,2812.504mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2328.268mil,2653.701mil)(2361.732mil,2687.165mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2340.137mil,3268.268mil)(2363.956mil,3292.087mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2341.063mil,2537.559mil)(2345.984mil,2537.559mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2345.984mil,2502.126mil)(2346.28mil,2502.421mil) on Top Layer Actual Width = 9.843mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2346.28mil,2502.421mil)(2398.695mil,2502.421mil) on Top Layer Actual Width = 9.843mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2348.937mil,2598.583mil)(2500.512mil,2598.583mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2357.401mil,3406.063mil)(2590.079mil,3173.386mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2361.732mil,2687.165mil)(2361.732mil,2693.071mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2361.732mil,2693.071mil)(2401.004mil,2693.071mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2361.732mil,2773.071mil)(2372.244mil,2762.559mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2363.956mil,3292.087mil)(2533.602mil,3292.087mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2370.03mil,3068.268mil)(2390.276mil,3068.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2372.244mil,2762.559mil)(2448.347mil,2762.559mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2373.543mil,3118.268mil)(2390.276mil,3118.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2373.543mil,3218.268mil)(2390.276mil,3218.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2374.035mil,3268.76mil)(2390.768mil,3268.76mil) on Top Layer Actual Width = 9.843mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2377.805mil,3168.268mil)(2390.276mil,3168.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2390.276mil,3018.268mil)(2468.032mil,3018.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2390.276mil,3218.268mil)(2407.008mil,3218.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2390.768mil,3268.76mil)(2471.476mil,3268.76mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2398.695mil,2502.421mil)(2401.102mil,2500.014mil) on Top Layer Actual Width = 9.843mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2401.004mil,2693.071mil)(2424.724mil,2669.35mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2401.102mil,2536.968mil)(2440.472mil,2536.968mil) on Top Layer Actual Width = 9.843mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2407.008mil,3218.268mil)(2461.142mil,3164.134mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2410.269mil,2889.921mil)(2420.112mil,2899.764mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2417.378mil,2732.504mil)(2447.559mil,2702.323mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2420.112mil,2899.764mil)(2424.724mil,2899.764mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2424.724mil,2669.35mil)(2447.067mil,2669.35mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2424.724mil,2899.764mil)(2428.453mil,2896.035mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2428.453mil,2868.846mil)(2428.453mil,2896.035mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2428.453mil,2868.846mil)(2489.685mil,2807.614mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2431.866mil,2812.504mil)(2447.559mil,2796.811mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2437.293mil,2874.173mil)(2547.529mil,2984.409mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2440.472mil,2984.409mil)(2461.142mil,3005.079mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2440.472mil,2984.409mil)(2597.953mil,2984.409mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2442.722mil,2856.854mil)(2551.974mil,2966.106mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2447.067mil,2669.35mil)(2448.347mil,2668.071mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2447.559mil,2702.323mil)(2448.347mil,2702.323mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2447.559mil,2796.811mil)(2448.347mil,2796.811mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2448.347mil,2702.323mil)(2449.134mil,2702.323mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2448.347mil,2762.559mil)(2449.134mil,2762.559mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2449.134mil,2702.323mil)(2479.252mil,2732.441mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2449.134mil,2762.559mil)(2479.252mil,2732.441mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2461.142mil,3005.079mil)(2461.142mil,3011.378mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2461.142mil,3011.378mil)(2468.032mil,3018.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2461.142mil,3159.606mil)(2461.142mil,3164.134mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2461.142mil,3159.606mil)(2468.032mil,3152.716mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2468.032mil,3018.268mil)(2471.968mil,3018.268mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2468.032mil,3152.716mil)(2471.968mil,3152.716mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2471.476mil,3268.76mil)(2471.968mil,3269.252mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2471.968mil,3202.126mil)(2471.968mil,3235mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2471.968mil,3235mil)(2471.968mil,3237.126mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2479.252mil,2732.441mil)(2479.843mil,2732.441mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2489.685mil,2807.614mil)(2492.831mil,2804.468mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2492.831mil,2782.444mil)(2492.831mil,2804.468mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2492.831mil,2782.444mil)(2555.043mil,2720.232mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2500.512mil,2513.937mil)(2500.512mil,2551.339mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2533.602mil,3292.087mil)(2545.806mil,3279.882mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2545.806mil,3279.882mil)(2648.15mil,3279.882mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2547.529mil,2984.409mil)(2653.071mil,2984.409mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2551.974mil,2966.106mil)(2633.223mil,2966.106mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2555.043mil,2720.232mil)(2633.223mil,2720.232mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2558.583mil,3195.63mil)(2559.37mil,3195.63mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2558.583mil,3229.882mil)(2559.272mil,3229.193mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2559.272mil,3229.193mil)(2597.264mil,3229.193mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2559.37mil,3195.63mil)(2577.848mil,3177.152mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2577.848mil,3177.152mil)(2586.312mil,3177.152mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2586.312mil,3177.152mil)(2590.079mil,3173.386mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2590.079mil,3173.386mil)(2593.562mil,3176.869mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2593.562mil,3176.869mil)(2645.136mil,3176.869mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2597.264mil,3229.193mil)(2597.953mil,3228.504mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2597.953mil,2984.409mil)(2637.323mil,3023.78mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2597.953mil,3228.504mil)(2598.642mil,3229.193mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2598.642mil,3229.193mil)(2647.461mil,3229.193mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2633.223mil,2720.232mil)(2650.097mil,2737.106mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2633.223mil,2966.106mil)(2668.626mil,2930.703mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2637.323mil,3023.78mil)(2842.047mil,3023.78mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2645.136mil,3176.869mil)(2648.15mil,3179.882mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2647.461mil,3229.193mil)(2648.15mil,3229.882mil) on Top Layer Actual Width = 15.748mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2647.752mil,2841.106mil)(2683.189mil,2805.669mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2648.15mil,3129.882mil)(2664.882mil,3129.882mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2650.097mil,2737.106mil)(2663.128mil,2737.106mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2653.071mil,2984.409mil)(2653.071mil,3031.653mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2653.071mil,2984.409mil)(2824.974mil,2984.409mil) on Bottom Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2663.128mil,2737.106mil)(2681.691mil,2755.669mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2663.898mil,2513.937mil)(2663.898mil,2551.339mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2664.882mil,3129.882mil)(2688.504mil,3153.504mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2668.626mil,2900.774mil)(2668.626mil,2930.703mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2668.626mil,2900.774mil)(2683.189mil,2886.211mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2670.336mil,3307.835mil)(2688.504mil,3289.666mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2681.691mil,2755.669mil)(2683.189mil,2755.669mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2683.189mil,2855.669mil)(2683.189mil,2886.211mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2688.504mil,3153.504mil)(2688.504mil,3289.666mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2708.275mil,2669.126mil)(2708.275mil,2730.755mil) on Top Layer Actual Width = 11.811mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2708.275mil,2730.755mil)(2733.189mil,2755.669mil) on Top Layer Actual Width = 11.811mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2733.189mil,2805.669mil)(2772.752mil,2845.232mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2733.189mil,2855.669mil)(2736.861mil,2859.341mil) on Top Layer Actual Width = 11.811mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2736.614mil,2517.677mil)(2736.732mil,2517.795mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2736.614mil,2517.677mil)(2739.291mil,2515mil) on Top Layer Actual Width = 8mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2736.732mil,2517.795mil)(2736.732mil,2551.339mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2736.861mil,2859.341mil)(2736.861mil,2887.098mil) on Top Layer Actual Width = 11.811mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2736.861mil,2887.098mil)(2741.595mil,2891.832mil) on Top Layer Actual Width = 11.811mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2739.685mil,2945.039mil)(2741.595mil,2943.13mil) on Top Layer Actual Width = 11.811mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2741.595mil,2891.832mil)(2741.595mil,2943.13mil) on Top Layer Actual Width = 11.811mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2772.752mil,2845.232mil)(2833.223mil,2845.232mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2786.929mil,3094.646mil)(2810.748mil,3070.827mil) on Bottom Layer Actual Width = 45.276mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2810.748mil,3070.827mil)(2860.393mil,3070.827mil) on Bottom Layer Actual Width = 45.276mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2824.974mil,2984.409mil)(2826.299mil,2984.409mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2826.299mil,2984.409mil)(2868.626mil,2942.083mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2833.223mil,2845.232mil)(2868.626mil,2880.635mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2833.223mil,2845.232mil)(2912.913mil,2765.542mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2842.047mil,3023.78mil)(2888.117mil,2977.709mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2860.393mil,3070.827mil)(2887.327mil,3043.893mil) on Bottom Layer Actual Width = 45.276mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2860mil,2720.563mil)(2887.327mil,2747.889mil) on Bottom Layer Actual Width = 45.276mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2860mil,2720mil)(2860mil,2720.563mil) on Bottom Layer Actual Width = 45.276mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2862.716mil,3279.882mil)(2941.457mil,3279.882mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2868.626mil,2880.635mil)(2868.626mil,2942.083mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2872.126mil,3060mil)(2872.589mil,3060.463mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2872.589mil,3060.463mil)(2894.479mil,3060.463mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2887.327mil,2747.889mil)(2887.327mil,3043.893mil) on Bottom Layer Actual Width = 45.276mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2888.117mil,2958.024mil)(2888.117mil,2977.709mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2888.117mil,2958.024mil)(2946.378mil,2899.764mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2894.479mil,3060.463mil)(2920.167mil,3086.151mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2900.118mil,2513.937mil)(2900.118mil,2551.339mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2900.118mil,2598.583mil)(2904.055mil,2598.583mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2904.055mil,2598.583mil)(2912.913mil,2607.441mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2912.913mil,2607.441mil)(2912.913mil,2682.244mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2912.913mil,2719.646mil)(2912.913mil,2765.542mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2946.378mil,2899.764mil)(2958.189mil,2899.764mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2958.189mil,2968.661mil)(2970mil,2968.661mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2970mil,2968.661mil)(3001.496mil,2937.165mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2978.858mil,3253.307mil)(2978.858mil,3279.882mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2978.858mil,3253.307mil)(2991.653mil,3240.512mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2983.78mil,2691.693mil)(3031.024mil,2691.693mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2991.653mil,3236.378mil)(2991.653mil,3240.512mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2999.528mil,2756.653mil)(2999.528mil,2784.606mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2999.528mil,2756.653mil)(3030.236mil,2725.945mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (2999.528mil,2822.008mil)(3001.496mil,2823.976mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3001.496mil,2823.976mil)(3001.496mil,2937.165mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3030.236mil,2725.945mil)(3031.024mil,2725.945mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3031.024mil,2725.945mil)(3031.811mil,2725.945mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3031.811mil,2725.945mil)(3062.52mil,2756.654mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3060.551mil,2823.977mil)(3060.551mil,2937.165mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3060.551mil,2823.977mil)(3062.52mil,2822.008mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3060.551mil,2937.165mil)(3092.047mil,2968.661mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3062.52mil,2756.654mil)(3062.52mil,2784.606mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3092.047mil,2968.661mil)(3103.858mil,2968.661mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3101.89mil,2858.425mil)(3101.89mil,2897.795mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-   Violation between Width Constraint: Track (3101.89mil,2897.795mil)(3103.858mil,2899.764mil) on Top Layer Actual Width = 7.874mil, Target Width = 10mil
-Rule Violations :379
+Processing Rule : Width Constraint (Min=3.543mil) (Max=196.85mil) (Preferred=10mil) (All)
+Rule Violations :0
 
 Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
 Rule Violations :0
 
-Processing Rule : Hole Size Constraint (Min=1mil) (Max=100mil) (All)
+Processing Rule : Minimum Annular Ring (Minimum=5.118mil) (All)
+Rule Violations :0
+
+Processing Rule : Minimum Annular Ring (Minimum=11.811mil) (IsPad)
+   Violation between Minimum Annular Ring: (10.906mil < 11.811mil) Pad TP29-1(3090mil,3569mil) on Multi-Layer (Annular Ring=10.906mil) On (Top Layer)
+   Violation between Minimum Annular Ring: (9.999mil < 11.811mil) Pad U3-1(5217mil,2339mil) on Multi-Layer (Annular Ring=10mil) On (Top Layer)
+   Violation between Minimum Annular Ring: (10mil < 11.811mil) Pad U3-2(5117mil,2339mil) on Multi-Layer (Annular Ring=10mil) On (Top Layer)
+   Violation between Minimum Annular Ring: (10mil < 11.811mil) Pad U3-3(4917mil,2339mil) on Multi-Layer (Annular Ring=10mil) On (Top Layer)
+   Violation between Minimum Annular Ring: (10mil < 11.811mil) Pad U3-4(4817mil,2339mil) on Multi-Layer (Annular Ring=10mil) On (Top Layer)
+   Violation between Minimum Annular Ring: (10mil < 11.811mil) Pad U3-5(4717mil,2339mil) on Multi-Layer (Annular Ring=10mil) On (Top Layer)
+   Violation between Minimum Annular Ring: (10mil < 11.811mil) Pad U3-6(4617mil,2339mil) on Multi-Layer (Annular Ring=10mil) On (Top Layer)
+Rule Violations :7
+
+Processing Rule : Acute Angle Constraint (Minimum=60.000) (All)
+   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Track (537mil,999mil)(1001mil,535mil) on Bottom Layer And Track (968mil,571mil)(968mil,675mil) on Bottom Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Track (3659mil,3690mil)(3710.882mil,3690mil) on Top Layer And Track (3664mil,3690mil)(3712.52mil,3641.48mil) on Top Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Track (398mil,847mil)(850mil,395mil) on Bottom Layer And Track (812mil,446mil)(812mil,566mil) on Bottom Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Pad C3-1(5056mil,1278.709mil) on Top Layer And Track (5061mil,1278mil)(5109mil,1278mil) on Top Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.971 < 60.000) Between Pad R8-1(3432.315mil,3736mil) on Top Layer And Track (3432.315mil,3736mil)(3432.315mil,3779.685mil) on Top Layer (Angle = 45.971)
+Rule Violations :5
+
+Processing Rule : Hole Size Constraint (Min=19.685mil) (Max=248.031mil) (IsPad)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=7.874mil) (Max=248.031mil) (All)
 Rule Violations :0
 
 Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
 Rule Violations :0
 
-Processing Rule : Minimum Solder Mask Sliver (Gap=10mil) (All),(All)
+Processing Rule : Minimum Solder Mask Sliver (Gap=1mil) (All),(All)
 Rule Violations :0
 
-Processing Rule : Silk To Solder Mask (Clearance=10mil) (IsPad),(All)
-Rule Violations :0
+Processing Rule : Silk To Solder Mask (Clearance=5.906mil) (IsPad),(All)
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C12-2(1880mil,1540mil) on Top Layer And Text "R12" (1892mil,1513mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C16-1(1880mil,1665mil) on Top Layer And Text "C12" (1852mil,1663mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C17-1(1403.622mil,745mil) on Top Layer And Text "TP12" (1322mil,713mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C17-2(1356.378mil,745mil) on Top Layer And Text "TP12" (1322mil,713mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.224mil < 5.906mil) Between Pad C18-1(1430mil,1149.252mil) on Top Layer And Text "TP13" (1357mil,1163mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.224mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C19-1(852mil,1566mil) on Top Layer And Text "C22" (759mil,1546mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C19-2(922mil,1566mil) on Top Layer And Text "C23" (899mil,1547mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.5mil < 5.906mil) Between Pad C20-1(1520mil,630mil) on Top Layer And Text "TP14" (1437mil,648mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.5mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (4.51mil < 5.906mil) Between Pad C20-2(1520mil,700mil) on Top Layer And Text "TP14" (1437mil,648mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [4.51mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C21-1(1545mil,1195mil) on Top Layer And Text "R21" (1462mil,1207mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C23-1(922mil,1489mil) on Top Layer And Text "C24" (899mil,1458mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C23-2(992mil,1489mil) on Top Layer And Text "C24" (899mil,1458mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C26-1(1585mil,1050mil) on Bottom Layer And Text "C27" (1579mil,1032mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C28-1(1760mil,1120mil) on Top Layer And Text "TP17" (1732mil,1098mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad C9-1(5217mil,2218mil) on Top Layer And Text "L2" (5174.005mil,2241.992mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad D1-1(6305mil,1113mil) on Top Layer And Text "R2" (6272mil,1111mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad D2-1(5635mil,2365mil) on Top Layer And Text "R4" (5602mil,2363mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad D3-2(6380mil,1113mil) on Top Layer And Text "R1" (6347mil,1111mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad D4-2(5710mil,2365mil) on Top Layer And Text "R3" (5677mil,2363mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad DNP2-2(1826mil,3036.598mil) on Top Layer And Text "C10R" (1797.438mil,3016.658mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (5mil < 5.906mil) Between Pad R15-1(885.5mil,1723mil) on Bottom Layer And Track (647mil,1753.5mil)(977mil,1753.5mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [5mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (5mil < 5.906mil) Between Pad R15-2(818.5mil,1723mil) on Bottom Layer And Track (647mil,1753.5mil)(977mil,1753.5mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [5mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R19-2(1460mil,666.299mil) on Top Layer And Text "TP14" (1437mil,648mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R20-1(1495mil,755mil) on Top Layer And Text "C20" (1492mil,753mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R20-1(1495mil,755mil) on Top Layer And Text "R19" (1437mil,753mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R20-2(1457.598mil,755mil) on Top Layer And Text "R19" (1437mil,753mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (5.77mil < 5.906mil) Between Pad R21-1(1485mil,1157.402mil) on Top Layer And Text "TP13" (1357mil,1163mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [5.77mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.419mil < 5.906mil) Between Pad R22-1(1491.299mil,1035mil) on Bottom Layer And Text "C27" (1579mil,1032mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.419mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R22-2(1528.701mil,1035mil) on Bottom Layer And Text "C27" (1579mil,1032mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R25-1(1414.5mil,2085mil) on Top Layer And Text "R26" (1318mil,2071mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R25-2(1347.5mil,2085mil) on Top Layer And Text "R26" (1318mil,2071mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R27-1(1758.5mil,1190mil) on Top Layer And Text "C28" (1667mil,1178mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R27-2(1691.5mil,1190mil) on Top Layer And Text "C28" (1667mil,1178mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R32-2(3263.5mil,1750mil) on Top Layer And Text "R31" (3272.5mil,1713mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R33-2(3117.087mil,1800mil) on Top Layer And Text "R32" (3137mil,1703mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R33-2(3117.087mil,1800mil) on Top Layer And Text "R34" (3137mil,1778mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad R5R-1(1813.504mil,2559.213mil) on Top Layer And Text "SB2" (1822mil,2563mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.028mil < 5.906mil) Between Pad R7-2(3721mil,3594.315mil) on Top Layer And Text "R6" (3701.005mil,3578.992mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.028mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB11-1(2843.5mil,1825mil) on Top Layer And Text "TP25" (2767mil,1808mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB11-2(2776.5mil,1825mil) on Top Layer And Text "TP25" (2767mil,1808mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB13-1(2623.5mil,1340mil) on Top Layer And Text "SB14" (2527mil,1303mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB13-2(2556.5mil,1340mil) on Top Layer And Text "SB14" (2527mil,1303mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB13-2(2556.5mil,1340mil) on Top Layer And Text "TP28" (2457mil,1288mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB14-1(2623.5mil,1240mil) on Top Layer And Text "SB12" (2527mil,1228mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB14-2(2556.5mil,1240mil) on Top Layer And Text "SB12" (2527mil,1228mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB14-2(2556.5mil,1240mil) on Top Layer And Text "TP27" (2457mil,1218mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB2-2(1855mil,2503.5mil) on Top Layer And Text "R5R" (1754.816mil,2494.218mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB3-2(4290mil,1701.5mil) on Top Layer And Text "U2" (4244mil,1678mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB6-2(852mil,1650mil) on Top Layer And Text "C19" (829mil,1624mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB7-1(988mil,1651mil) on Top Layer And Text "SB8" (979mil,1627mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB7-2(921mil,1651mil) on Top Layer And Text "C19" (829mil,1624mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad SB9-2(1830mil,1103.5mil) on Top Layer And Text "TP17" (1732mil,1098mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (3.367mil < 5.906mil) Between Pad TP10-TP(2050mil,1455mil) on Top Layer And Track (2020mil,1415mil)(2020mil,1485mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [3.367mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad TP11-TP(2215mil,1790mil) on Top Layer And Text "R13" (2138mil,1792mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad TP13-TP(1380mil,1110mil) on Top Layer And Text "U9" (1347mil,1107mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (1.563mil < 5.906mil) Between Pad TP13-TP(1380mil,1110mil) on Top Layer And Track (1406.378mil,1092.126mil)(1406.378mil,1100.039mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.563mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (5.234mil < 5.906mil) Between Pad TP13-TP(1380mil,1110mil) on Top Layer And Track (1406.378mil,1092.126mil)(1453.622mil,1092.126mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [5.234mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (4.999mil < 5.906mil) Between Pad TP14-TP(1460mil,595mil) on Top Layer And Track (1490mil,605mil)(1490mil,620mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [4.999mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (4.999mil < 5.906mil) Between Pad TP14-TP(1460mil,595mil) on Top Layer And Track (1490mil,605mil)(1550mil,605mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [4.999mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad TP16-TP(1076mil,1625mil) on Top Layer And Text "SB8" (979mil,1627mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (3.899mil < 5.906mil) Between Pad TP16-TP(1076mil,1625mil) on Top Layer And Track (1092mil,1599mil)(1107mil,1599mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [3.899mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad TP19-TP(1835mil,1175mil) on Top Layer And Text "SB9" (1797mil,1163mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad TP1-TP(5247mil,811mil) on Top Layer And Track (5157mil,826mil)(6147mil,826mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad TP26-TP(2600mil,1550mil) on Top Layer And Text "TP20" (2582mil,1518mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad TP28-TP(2480mil,1235mil) on Top Layer And Text "TP27" (2457mil,1218mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad TP3-TP(6112mil,816mil) on Top Layer And Track (5157mil,826mil)(6147mil,826mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (5.367mil < 5.906mil) Between Pad TP6-TP(3220mil,3651mil) on Top Layer And Track (3252mil,3644mil)(3252mil,3659mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [5.367mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad TP8-TP(2085mil,1020mil) on Top Layer And Text "SB5" (2052mil,1013mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U13-4(3361.716mil,3517mil) on Top Layer And Text "C14" (3360.488mil,3519.995mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U14-16(2946.299mil,1654.803mil) on Top Layer And Text "R35" (2948mil,1687mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U14-17(2906.929mil,1654.803mil) on Top Layer And Text "R35" (2948mil,1687mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U14-18(2867.559mil,1654.803mil) on Top Layer And Text "R35" (2948mil,1687mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U14-21(2721.89mil,1544.567mil) on Top Layer And Text "TP20" (2582mil,1518mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (4.459mil < 5.906mil) Between Pad U14-22(2721.89mil,1505.197mil) on Top Layer And Text "TP20" (2582mil,1518mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [4.459mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (3.054mil < 5.906mil) Between Pad U14-44(3300.63mil,1080mil) on Top Layer And Text "TP24" (3318mil,1038mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [3.054mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U14-45(3340mil,1080mil) on Top Layer And Text "TP24" (3318mil,1038mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U14-46(3379.37mil,1080mil) on Top Layer And Text "TP24" (3318mil,1038mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U14-47(3418.74mil,1080mil) on Top Layer And Text "TP24" (3318mil,1038mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U5-1(1950mil,1527.716mil) on Top Layer And Text "R12" (1892mil,1513mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U5-3(2050mil,1527.716mil) on Top Layer And Text "TP10" (2027mil,1508mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U5-4(2100mil,1527.716mil) on Top Layer And Text "TP10" (2027mil,1508mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U6-6(2170mil,902.598mil) on Top Layer And Text "U4" (2117mil,879mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U8-2(761mil,1773.268mil) on Top Layer And Text "SB6" (756mil,1713mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U8-3(811mil,1773.268mil) on Top Layer And Text "SB6" (756mil,1713mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (3.825mil < 5.906mil) Between Pad U8-4(861mil,1773.268mil) on Top Layer And Text "SB6" (756mil,1713mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [3.825mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U8-5(911mil,1773.268mil) on Top Layer And Text "SB7" (892mil,1714mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U8-6(961mil,1773.268mil) on Top Layer And Text "SB7" (892mil,1714mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U9-1(1385mil,827.716mil) on Top Layer And Text "C17" (1334mil,808mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (3.708mil < 5.906mil) Between Pad U9-14(1385mil,1042.283mil) on Top Layer And Text "R17" (1292mil,1003mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [3.708mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U9-2(1435mil,827.716mil) on Top Layer And Text "R20" (1438mil,808mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5.906mil) Between Pad U9-3(1485mil,827.716mil) on Top Layer And Text "R20" (1438mil,808mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (2.709mil < 5.906mil) Between Pad U9-4(1535mil,827.716mil) on Top Layer And Text "R20" (1438mil,808mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.709mil]
+Rule Violations :92
 
-Processing Rule : Silk to Silk (Clearance=10mil) (All),(All)
-Rule Violations :0
+Processing Rule : Silk to Silk (Clearance=3mil) (All),(All)
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Arc (1351.535mil,827.716mil) on Top Overlay And Text "C17" (1334mil,808mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Arc (1916.535mil,1527.716mil) on Top Overlay And Text "R12" (1892mil,1513mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Region (0 hole(s)) Top Overlay And Text "R1" (6347mil,1111mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Region (0 hole(s)) Top Overlay And Text "R2" (6272mil,1111mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Region (0 hole(s)) Top Overlay And Text "R3" (5677mil,2363mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Region (0 hole(s)) Top Overlay And Text "R4" (5602mil,2363mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C10R" (1797.438mil,3016.658mil) on Top Overlay And Track (1801mil,3015.299mil)(1801mil,3025.299mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C10R" (1797.438mil,3016.658mil) on Top Overlay And Track (1801mil,3015.299mil)(1851mil,3015.299mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C10R" (1797.438mil,3016.658mil) on Top Overlay And Track (1851mil,3015.299mil)(1851mil,3025.299mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (2.5mil < 3mil) Between Text "C12" (1852mil,1663mil) on Top Overlay And Track (1910mil,1640mil)(1910mil,1655mil) on Top Overlay Silk Text to Silk Clearance [2.5mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C12" (1852mil,1663mil) on Top Overlay And Track (1926.575mil,1572.008mil)(1926.575mil,1697.992mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (0.357mil < 3mil) Between Text "C12" (1852mil,1663mil) on Top Overlay And Track (1926.575mil,1697.992mil)(2123.425mil,1697.992mil) on Top Overlay Silk Text to Silk Clearance [0.357mil]
+   Violation between Silk To Silk Clearance Constraint: (1.312mil < 3mil) Between Text "C15" (3205.005mil,3763.488mil) on Top Overlay And Track (3191mil,3769mil)(3206mil,3769mil) on Top Overlay Silk Text to Silk Clearance [1.312mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C16" (1852mil,1788mil) on Top Overlay And Text "U5" (1912mil,1807mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C18" (1408mil,1200mil) on Top Overlay And Text "R21" (1462mil,1207mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (2.01mil < 3mil) Between Text "C18" (1408mil,1200mil) on Top Overlay And Text "TP13" (1357mil,1163mil) on Top Overlay Silk Text to Silk Clearance [2.01mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C19" (829mil,1624mil) on Top Overlay And Track (883.5mil,1615mil)(883.5mil,1685mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C19" (829mil,1624mil) on Top Overlay And Track (889.5mil,1616mil)(889.5mil,1686mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (2.5mil < 3mil) Between Text "C19" (829mil,1624mil) on Top Overlay And Track (889.5mil,1616mil)(904.5mil,1616mil) on Top Overlay Silk Text to Silk Clearance [2.5mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C20" (1492mil,753mil) on Top Overlay And Text "R19" (1437mil,753mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C20" (1492mil,753mil) on Top Overlay And Track (1506.299mil,780mil)(1516.299mil,780mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C20" (1492mil,753mil) on Top Overlay And Track (1516.299mil,730mil)(1516.299mil,780mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C22" (759mil,1546mil) on Top Overlay And Track (827mil,1536mil)(827mil,1596mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C23" (899mil,1547mil) on Top Overlay And Track (947mil,1536mil)(947mil,1596mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C23" (899mil,1547mil) on Top Overlay And Track (977mil,1529mil)(977mil,1599mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C24" (899mil,1458mil) on Top Overlay And Track (897mil,1459mil)(897mil,1519mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C24" (899mil,1458mil) on Top Overlay And Track (897mil,1459mil)(912mil,1459mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C27" (1579mil,1032mil) on Bottom Overlay And Track (1540mil,1060mil)(1550mil,1060mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C27" (1579mil,1032mil) on Bottom Overlay And Track (1550mil,1010mil)(1550mil,1060mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "C27" (1579mil,1032mil) on Bottom Overlay And Track (1555mil,1025mil)(1555mil,1040mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (1.5mil < 3mil) Between Text "C27" (1579mil,1032mil) on Bottom Overlay And Track (1555mil,1025mil)(1615mil,1025mil) on Bottom Overlay Silk Text to Silk Clearance [1.5mil]
+   Violation between Silk To Silk Clearance Constraint: (1.5mil < 3mil) Between Text "C28" (1667mil,1178mil) on Top Overlay And Track (1660mil,1155mil)(1660mil,1225mil) on Top Overlay Silk Text to Silk Clearance [1.5mil]
+   Violation between Silk To Silk Clearance Constraint: (0.016mil < 3mil) Between Text "D6" (1263mil,2138mil) on Top Overlay And Text "R25" (1318mil,2148mil) on Top Overlay Silk Text to Silk Clearance [0.016mil]
+   Violation between Silk To Silk Clearance Constraint: (0.026mil < 3mil) Between Text "D7" (4187mil,1823mil) on Top Overlay And Text "R29" (4102mil,1828mil) on Top Overlay Silk Text to Silk Clearance [0.026mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "J5" (2829mil,315mil) on Top Overlay And Text "The Underwater Robotics Team" (1215mil,330mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "Q1" (1310mil,1922mil) on Top Overlay And Text "R23" (1233mil,1918mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R1" (6347mil,1111mil) on Top Overlay And Track (6355mil,1088mil)(6355mil,1208mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R1" (6347mil,1111mil) on Top Overlay And Track (6355mil,1138mil)(6405mil,1138mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R1" (6347mil,1111mil) on Top Overlay And Track (6360mil,1158mil)(6380mil,1138mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R1" (6347mil,1111mil) on Top Overlay And Track (6380mil,1138mil)(6400mil,1158mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R12" (1892mil,1513mil) on Top Overlay And Track (1850mil,1515mil)(1910mil,1515mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R12" (1892mil,1513mil) on Top Overlay And Track (1910mil,1515mil)(1910mil,1530mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R15" (759mil,1765mil) on Bottom Overlay And Track (647mil,1753.5mil)(977mil,1753.5mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R19" (1437mil,753mil) on Top Overlay And Track (1436.299mil,730mil)(1436.299mil,780mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R19" (1437mil,753mil) on Top Overlay And Track (1436.299mil,780mil)(1446.299mil,780mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R19" (1437mil,753mil) on Top Overlay And Track (1506.299mil,780mil)(1516.299mil,780mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R19" (1437mil,753mil) on Top Overlay And Track (1516.299mil,730mil)(1516.299mil,780mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R2" (6272mil,1111mil) on Top Overlay And Track (6280mil,1088mil)(6280mil,1208mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R2" (6272mil,1111mil) on Top Overlay And Track (6280mil,1137mil)(6285mil,1137mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R2" (6272mil,1111mil) on Top Overlay And Track (6285mil,1138mil)(6305mil,1158mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R2" (6272mil,1111mil) on Top Overlay And Track (6285mil,1138mil)(6325mil,1138mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R2" (6272mil,1111mil) on Top Overlay And Track (6305mil,1158mil)(6325mil,1138mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R2" (6272mil,1111mil) on Top Overlay And Track (6325mil,1137mil)(6330mil,1137mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (2.516mil < 3mil) Between Text "R2" (6272mil,1111mil) on Top Overlay And Track (6330mil,1088mil)(6330mil,1208mil) on Top Overlay Silk Text to Silk Clearance [2.516mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R21" (1462mil,1207mil) on Top Overlay And Track (1515mil,1205mil)(1515mil,1220mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R21" (1462mil,1207mil) on Top Overlay And Track (1515mil,1220mil)(1575mil,1220mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R23" (1233mil,1918mil) on Top Overlay And Text "R24" (1158mil,1918mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (1.5mil < 3mil) Between Text "R26" (1318mil,2071mil) on Top Overlay And Track (1311mil,1990mil)(1311mil,2110mil) on Top Overlay Silk Text to Silk Clearance [1.5mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R26" (1318mil,2071mil) on Top Overlay And Track (1316mil,2050mil)(1316mil,2120mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R3" (5677mil,2363mil) on Top Overlay And Track (5685mil,2340mil)(5685mil,2460mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R3" (5677mil,2363mil) on Top Overlay And Track (5685mil,2390mil)(5735mil,2390mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R3" (5677mil,2363mil) on Top Overlay And Track (5690mil,2410mil)(5710mil,2390mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R3" (5677mil,2363mil) on Top Overlay And Track (5710mil,2390mil)(5730mil,2410mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (2.516mil < 3mil) Between Text "R3" (5677mil,2363mil) on Top Overlay And Track (5735mil,2340mil)(5735mil,2460mil) on Top Overlay Silk Text to Silk Clearance [2.516mil]
+   Violation between Silk To Silk Clearance Constraint: (2.262mil < 3mil) Between Text "R31" (3272.5mil,1713mil) on Top Overlay And Track (3280mil,1715mil)(3295mil,1715mil) on Top Overlay Silk Text to Silk Clearance [2.262mil]
+   Violation between Silk To Silk Clearance Constraint: (2.268mil < 3mil) Between Text "R31" (3272.5mil,1713mil) on Top Overlay And Track (3280mil,1785mil)(3295mil,1785mil) on Top Overlay Silk Text to Silk Clearance [2.268mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R32" (3137mil,1703mil) on Top Overlay And Text "R34" (3137mil,1778mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R32" (3137mil,1703mil) on Top Overlay And Track (3026.535mil,1729.134mil)(3130.866mil,1729.134mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R32" (3137mil,1703mil) on Top Overlay And Track (3130.866mil,1729.134mil)(3130.866mil,1752.756mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R34" (3137mil,1778mil) on Top Overlay And Track (3130.866mil,1847.244mil)(3130.866mil,1870.866mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R4" (5602mil,2363mil) on Top Overlay And Track (5610mil,2340mil)(5610mil,2460mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R4" (5602mil,2363mil) on Top Overlay And Track (5610mil,2389mil)(5615mil,2389mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R4" (5602mil,2363mil) on Top Overlay And Track (5615mil,2390mil)(5635mil,2410mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R4" (5602mil,2363mil) on Top Overlay And Track (5615mil,2390mil)(5655mil,2390mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R4" (5602mil,2363mil) on Top Overlay And Track (5635mil,2410mil)(5655mil,2390mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (2.516mil < 3mil) Between Text "R4" (5602mil,2363mil) on Top Overlay And Track (5660mil,2340mil)(5660mil,2460mil) on Top Overlay Silk Text to Silk Clearance [2.516mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R5" (1897mil,2563mil) on Top Overlay And Text "SB2" (1822mil,2563mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "R5R" (1754.816mil,2494.218mil) on Top Overlay And Track (1820mil,2520mil)(1820mil,2535mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (2.505mil < 3mil) Between Text "R6" (3701.005mil,3578.992mil) on Top Overlay And Track (3693mil,3529mil)(3693mil,3544mil) on Top Overlay Silk Text to Silk Clearance [2.505mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB10" (2673mil,1737mil) on Top Overlay And Text "TP26" (2577mil,1603mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB10" (2673mil,1737mil) on Top Overlay And Track (2666.772mil,1548.504mil)(2666.772mil,1709.921mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB10" (2673mil,1737mil) on Top Overlay And Track (2666.772mil,1709.921mil)(2828.189mil,1709.921mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB12" (2527mil,1228mil) on Top Overlay And Text "TP27" (2457mil,1218mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB12" (2527mil,1228mil) on Top Overlay And Track (2525mil,1205mil)(2525mil,1275mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB14" (2527mil,1303mil) on Top Overlay And Text "TP28" (2457mil,1288mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB14" (2527mil,1303mil) on Top Overlay And Track (2525mil,1305mil)(2525mil,1375mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB14" (2527mil,1303mil) on Top Overlay And Track (2525mil,1305mil)(2540mil,1305mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB2" (1822mil,2563mil) on Top Overlay And Track (1824.803mil,2584.213mil)(1834.803mil,2584.213mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB2" (1822mil,2563mil) on Top Overlay And Track (1834.803mil,2534.213mil)(1834.803mil,2584.213mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "SB8" (979mil,1627mil) on Top Overlay And Track (1019.5mil,1616mil)(1019.5mil,1686mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (1.5mil < 3mil) Between Text "SB9" (1797mil,1163mil) on Top Overlay And Track (1790mil,1155mil)(1790mil,1225mil) on Top Overlay Silk Text to Silk Clearance [1.5mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP12" (1322mil,713mil) on Top Overlay And Track (1345.551mil,711.535mil)(1414.449mil,711.535mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (2.779mil < 3mil) Between Text "TP12" (1322mil,713mil) on Top Overlay And Track (1435mil,715mil)(1435mil,725mil) on Top Overlay Silk Text to Silk Clearance [2.779mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP13" (1357mil,1163mil) on Top Overlay And Track (1406.378mil,1164.252mil)(1406.378mil,1172.126mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP13" (1357mil,1163mil) on Top Overlay And Track (1406.378mil,1172.126mil)(1453.622mil,1172.126mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP13" (1357mil,1163mil) on Top Overlay And Track (1453.622mil,1164.213mil)(1453.622mil,1172.126mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP13" (1357mil,1163mil) on Top Overlay And Track (1460mil,1168.701mil)(1460mil,1178.701mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP13" (1357mil,1163mil) on Top Overlay And Track (1460mil,1178.701mil)(1510mil,1178.701mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP14" (1437mil,648mil) on Top Overlay And Track (1435mil,645mil)(1485mil,645mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP14" (1437mil,648mil) on Top Overlay And Track (1485mil,645mil)(1485mil,655mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP16" (1053mil,1678mil) on Top Overlay And Text "U12" (1122mil,1702mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP17" (1732mil,1098mil) on Top Overlay And Track (1785mil,1090mil)(1785mil,1150mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP17" (1732mil,1098mil) on Top Overlay And Track (1795mil,1120mil)(1795mil,1135mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (1.51mil < 3mil) Between Text "TP17" (1732mil,1098mil) on Top Overlay And Track (1795mil,1135mil)(1865mil,1135mil) on Top Overlay Silk Text to Silk Clearance [1.51mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP20" (2582mil,1518mil) on Top Overlay And Track (2666.772mil,1548.504mil)(2666.772mil,1709.921mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP23" (2442mil,1703mil) on Top Overlay And Track (2515mil,1630mil)(2515mil,1700mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP23" (2442mil,1703mil) on Top Overlay And Track (2515mil,1700mil)(2530mil,1700mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP25" (2767mil,1808mil) on Top Overlay And Track (2875mil,1790mil)(2875mil,1860mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP25" (2767mil,1808mil) on Top Overlay And Track (2880mil,1830mil)(2880mil,1845mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (2.139mil < 3mil) Between Text "TP25" (2767mil,1808mil) on Top Overlay And Track (2880mil,1845mil)(2950mil,1845mil) on Top Overlay Silk Text to Silk Clearance [2.139mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP26" (2577mil,1603mil) on Top Overlay And Track (2630mil,1630mil)(2645mil,1630mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP26" (2577mil,1603mil) on Top Overlay And Track (2645mil,1630mil)(2645mil,1700mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP26" (2577mil,1603mil) on Top Overlay And Track (2666.772mil,1548.504mil)(2666.772mil,1709.921mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP27" (2457mil,1218mil) on Top Overlay And Track (2525mil,1205mil)(2525mil,1275mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP28" (2457mil,1288mil) on Top Overlay And Track (2525mil,1305mil)(2525mil,1375mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "TP28" (2457mil,1288mil) on Top Overlay And Track (2525mil,1305mil)(2540mil,1305mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (0.526mil < 3mil) Between Text "TP3" (6089mil,869mil) on Top Overlay And Track (6177mil,856mil)(6177mil,1846mil) on Top Overlay Silk Text to Silk Clearance [0.526mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 3mil) Between Text "U2" (4244mil,1678mil) on Top Overlay And Track (4255mil,1670mil)(4255mil,1685mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (2.5mil < 3mil) Between Text "U2" (4244mil,1678mil) on Top Overlay And Track (4255mil,1670mil)(4325mil,1670mil) on Top Overlay Silk Text to Silk Clearance [2.5mil]
+Rule Violations :119
 
 Processing Rule : Net Antennae (Tolerance=0mil) (All)
-Rule Violations :0
+   Violation between Net Antennae: Track (1480mil,2953.359mil)(1632.848mil,2953.359mil) on Top Layer 
+   Violation between Net Antennae: Track (1485mil,2971.233mil)(1632.848mil,2971.233mil) on Top Layer 
+   Violation between Net Antennae: Track (3686.153mil,912mil)(4278mil,912mil) on Top Layer 
+   Violation between Net Antennae: Track (3697.558mil,832mil)(4300mil,832mil) on Top Layer 
+Rule Violations :4
+
+Processing Rule : Board Clearance Constraint (Gap=0mil) (All)
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 7.874mil) Between Board Edge And Text "U3" (4507mil,2589mil) on Top Overlay 
+Rule Violations :1
 
 Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
 Rule Violations :0
 
 
-Violations Detected : 500
+Violations Detected : 438
 Waived Violations : 0
-Time Elapsed        : 00:00:00
+Time Elapsed        : 00:00:01
