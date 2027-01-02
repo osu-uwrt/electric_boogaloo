@@ -1,0 +1,107 @@
+Change Footprint: Footprint Not Found FP-RQ73C2A-IPC_B
+Change Footprint: Footprint Not Found FP-RQ73C2A-IPC_B
+Change Footprint: Footprint Not Found MCA 1206_VIS
+Added Component: Designator=C7(CAPACITOR_0402)
+Add component (AddParameter): Name = "Made By"; Value = "Robert Pafford"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "478-7868-1-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "+/- 10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verified By"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "25V"; VariantName = "[No Variations]"
+Added Component: Designator=C8(CAPACITOR_0402)
+Add component (AddParameter): Name = "Made By"; Value = "Robert Pafford"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "478-7868-1-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "+/- 10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verified By"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "25V"; VariantName = "[No Variations]"
+Added Component: Designator=C51(CAPACITOR_0402)
+Add component (AddParameter): Name = "Made By"; Value = "Robert Pafford"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "478-7868-1-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "+/- 10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verified By"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "25V"; VariantName = "[No Variations]"
+Added Component: Designator=R15(RESISTOR_0402)
+Add component (AddParameter): Name = "Digikey Part Numer"; Value = "CR0603-JW-104ELFTR-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Made By"; Value = "Robert Pafford"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "YAG3436CT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "+/- 1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value  (Ohms)"; Value = "10K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verified By"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Wattage"; Value = "1/16W"; VariantName = "[No Variations]"
+Added Component: Designator=R16(RESISTOR_0402)
+Add component (AddParameter): Name = "Digikey Part Numer"; Value = "CR0603-JW-104ELFTR-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Made By"; Value = "Robert Pafford"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "YAG3436CT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "+/- 1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value  (Ohms)"; Value = "10K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verified By"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Wattage"; Value = "1/16W"; VariantName = "[No Variations]"
+Added Component: Designator=U10(SOIC-14)
+Add component (AddParameter): Name = "Made By"; Value = "Robert Pafford"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max FD Rate"; Value = "8 Mbps"; VariantName = "[No Variations]"
+Added Component: Designator=U11(SOIC-8)
+Add component (AddParameter): Name = "Made By"; Value = "Robert Pafford"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Data Rate"; Value = "5Mbps"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "771-TJA1442AT/0Z"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=3V3 Pin=C7-1
+Added Pin To Net: NetName=GND Pin=C7-2
+Added Pin To Net: NetName=3V3 Pin=C8-1
+Added Pin To Net: NetName=GND Pin=C8-2
+Added Pin To Net: NetName=Filters + ADC Analog 5V Pin=C51-1
+Added Pin To Net: NetName=GND Pin=C51-2
+Added Pin To Net: NetName=3V3 Pin=R15-1
+Added Pin To Net: NetName=GND Pin=R16-2
+Added Pin To Net: NetName=GND Pin=U10-7
+Added Pin To Net: NetName=3V3 Pin=U10-14
+Added Pin To Net: NetName=GND Pin=U11-2
+Added Pin To Net: NetName=Filters + ADC Analog 5V Pin=U11-3
+Added Pin To Net: NetName=3V3 Pin=U11-5
+Added Pin To Net: NetName=CAN_N Pin=U11-6
+Added Pin To Net: NetName=CAN_P Pin=U11-7
+Added Pin To Net: NetName=CANRX Pin=U10-2
+Added Pin To Net: NetName=CANRX Pin=U11-4
+Added Net: Name=CANRX
+Added Pin To Net: NetName=CANTX Pin=U10-1
+Added Pin To Net: NetName=CANTX Pin=U11-1
+Added Net: Name=CANTX
+Added Pin To Net: NetName=CS_CAN Pin=J2-39
+Added Pin To Net: NetName=CS_CAN Pin=R15-2
+Added Pin To Net: NetName=CS_CAN Pin=U10-13
+Added Net: Name=CS_CAN
+Added Pin To Net: NetName=INT_CAN Pin=J2-25
+Added Pin To Net: NetName=INT_CAN Pin=U10-4
+Added Net: Name=INT_CAN
+Added Pin To Net: NetName=MISO_CAN Pin=J2-40
+Added Pin To Net: NetName=MISO_CAN Pin=U10-12
+Added Net: Name=MISO_CAN
+Added Pin To Net: NetName=MOSI_CAN Pin=J2-44
+Added Pin To Net: NetName=MOSI_CAN Pin=U10-11
+Added Net: Name=MOSI_CAN
+Added Pin To Net: NetName=NetJ2_41 Pin=J2-41
+Added Pin To Net: NetName=NetJ2_41 Pin=R10-2
+Added Net: Name=NetJ2_41
+Added Pin To Net: NetName=NetR16_1 Pin=R16-1
+Added Pin To Net: NetName=NetR16_1 Pin=U11-8
+Added Net: Name=NetR16_1
+Added Pin To Net: NetName=SCK_CAN Pin=J2-38
+Added Pin To Net: NetName=SCK_CAN Pin=U10-6
+Added Pin To Net: NetName=SCK_CAN Pin=U10-10
+Added Net: Name=SCK_CAN
+Added Member To Class: ClassName=Connectors Member=Component C7 100nF Ceramic 25V
+Added Member To Class: ClassName=Connectors Member=Component C8 100nF Ceramic 25V
+Added Member To Class: ClassName=Connectors Member=Component C51 100nF Ceramic 25V
+Added Member To Class: ClassName=Power_ACOUSTIC Member=Component L1 15uH
+Added Member To Class: ClassName=Connectors Member=Component R15 10k Ohm 1% 1/16W
+Added Member To Class: ClassName=Connectors Member=Component R16 10k Ohm 1% 1/16W
+Added Member To Class: ClassName=Connectors Member=Component U10 MCP2517FD
+Added Member To Class: ClassName=Connectors Member=Component U11 CAN Transceiver

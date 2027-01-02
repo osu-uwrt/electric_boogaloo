@@ -1,0 +1,25 @@
+Change Component Footprint: Designator=J3 Old Footprint=CONN_MOLEX_MICROFIT+_4_POS_R/A - duplicate New Footprint=CONN_2068320000-SD_04_MOL
+Change Component Footprint: Designator=J4 Old Footprint=CONN_MOLEX_MICROFIT+_4_POS_R/A - duplicate New Footprint=CONN_2068320000-SD_04_MOL
+Change Footprint: Footprint Not Found FP-RQ73C2A-IPC_B
+Change Footprint: Footprint Not Found FP-RQ73C2A-IPC_B
+Change Footprint: Footprint Not Found MCA 1206_VIS
+Change Component Comment : Designator=J3 Old Comment=Microfit+ R/A New Comment=2068320401
+Change Component Comment : Designator=J4 Old Comment=Microfit+ R/A New Comment=2068320401
+Change Managed Component Library Link : Designator=J3 Old VaultGUID= New VaultGUID=B8EE8E38-57E6-4EF3-8553-CCFC8FAD8347 Old ItemGUID= New ItemGUID=B649BECB-53A6-4603-B5C8-45BEA6702930 Old RevisionGUID= New RevisionGUID=9F45FFD3-C235-4FFA-B077-558C1CCF270E
+Change Managed Component Library Link : Designator=J4 Old VaultGUID= New VaultGUID=B8EE8E38-57E6-4EF3-8553-CCFC8FAD8347 Old ItemGUID= New ItemGUID=B649BECB-53A6-4603-B5C8-45BEA6702930 Old RevisionGUID= New RevisionGUID=9F45FFD3-C235-4FFA-B077-558C1CCF270E
+Change component parameters: Designator = "J3" ("J3"); Footprint = "CONN_MOLEX_MICROFIT+_4_POS_R/A - duplicate"; UniqueID = "\XKXRZGFV" ("\XKXRZGFV")
+Change component parameters (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Design Item ID"; Value = "2068320401"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Molex Connector Corporation"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "2068320401"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Source"; Value = "2068320401.SchLib"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J4" ("J4"); Footprint = "CONN_MOLEX_MICROFIT+_4_POS_R/A - duplicate"; UniqueID = "\ZPFTERPF" ("\ZPFTERPF")
+Change component parameters (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Design Item ID"; Value = "2068320401"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Molex Connector Corporation"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "2068320401"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Source"; Value = "2068320401.SchLib"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
